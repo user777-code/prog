@@ -1,0 +1,4231 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FULL BODY HYPER × WOD — Coach Vocal Reptincel & Cycle S1→S8</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Bebas Neue, Chakra Petch, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bebas Neue"', 'sans-serif'],
+            sport: ['"Chakra Petch"', 'sans-serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            carbon: {
+              950: '#0B0D10',
+              900: '#101318',
+              850: '#151921',
+              800: '#1B212C',
+              700: '#262F3F',
+            },
+            volt: {
+              DEFAULT: '#D4FF00',
+              dim: 'rgba(212, 255, 0, 0.14)',
+              border: 'rgba(212, 255, 0, 0.38)',
+            },
+            flame: {
+              DEFAULT: '#FF5500',
+              dim: 'rgba(255, 85, 0, 0.15)',
+              border: 'rgba(255, 85, 0, 0.42)',
+            },
+            recup: {
+              DEFAULT: '#00E5FF',
+              dim: 'rgba(0, 229, 255, 0.13)',
+              border: 'rgba(0, 229, 255, 0.35)',
+            },
+            corep: {
+              DEFAULT: '#B558FF',
+              dim: 'rgba(181, 88, 255, 0.13)',
+              border: 'rgba(181, 88, 255, 0.35)',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    body {
+      background-color: #0B0D10;
+      color: #F3F4F6;
+      font-family: 'Inter', sans-serif;
+      background-image:
+        radial-gradient(circle at 8% 0%, rgba(255, 85, 0, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 92% 6%, rgba(212, 255, 0, 0.065) 0%, transparent 40%),
+        radial-gradient(circle at 50% 100%, rgba(0, 229, 255, 0.04) 0%, transparent 50%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0D10;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #262F3F;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3A475F;
+    }
+
+    .carbon-card {
+      background: rgba(21, 25, 33, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .carbon-elevated {
+      background: rgba(27, 33, 44, 0.96);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .round-btn {
+      transition: all 0.15s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .round-btn:active {
+      transform: scale(0.91);
+    }
+
+    @keyframes pulseVolt {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(212, 255, 0, 0.36); }
+      50% { box-shadow: 0 0 18px 3px rgba(212, 255, 0, 0.18); }
+    }
+    .active-week-glow {
+      animation: pulseVolt 2.6s infinite;
+    }
+
+    @keyframes reptincelStrobe {
+      0%, 100% {
+        background: linear-gradient(135deg, #FF5500 0%, #FF2A00 100%);
+        color: #FFFFFF;
+      }
+      50% {
+        background: linear-gradient(135deg, #D4FF00 0%, #A6FF00 100%);
+        color: #0B0D10;
+      }
+    }
+    .reptincel-flash-banner {
+      animation: reptincelStrobe 0.6s infinite;
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-view {
+      animation: fadeSlideUp 0.22s ease-out forwards;
+    }
+
+    /* Turbo Range Slider */
+    input[type=range].turbo-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type=range].turbo-slider::-webkit-slider-runnable-track {
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #00E5FF 0%, #D4FF00 50%, #FF5500 100%);
+    }
+    input[type=range].turbo-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 3px solid #0B0D10;
+      margin-top: -7px;
+      box-shadow: 0 0 12px rgba(255, 85, 0, 0.9);
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen pb-48 selection:bg-volt selection:text-carbon-950">
+
+  <!-- SINGLE DEDICATED HTML5 AUDIO CHANNEL FOR MASTERED 0dBFS WAV VOICE & FX (ZERO ECHO) -->
+  <audio id="single-voice-player" preload="auto" playsinline></audio>
+
+  <!-- ======================================================================= -->
+  <!-- STICKY HEADER WITH COACH REPTINCEL STATUS & 1-CLICK TEST BUTTON         -->
+  <!-- ======================================================================= -->
+  <header class="sticky top-0 z-30 border-b border-white/[0.09] bg-carbon-950/92 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 py-3">
+      <div class="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-3">
+        
+        <!-- Brand Identity + Reptincel Badge -->
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-flame/25 to-volt/15 border border-flame/50 flex items-center justify-center text-flame shadow-[0_0_22px_rgba(255,85,0,0.28)] shrink-0">
+              <span class="text-2xl leading-none">🔥</span>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <h1 class="font-display text-2xl sm:text-3xl tracking-wider text-white leading-none">
+                  FULL BODY <span class="text-volt">HYPER</span> <span class="text-neutral-500">×</span> <span class="text-flame">WOD</span>
+                </h1>
+                <!-- Live Gemini TTS Voice Status Badge -->
+                <span id="tts-status-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-flame/15 text-flame border border-flame/40">
+                  <span class="w-1.5 h-1.5 rounded-full bg-flame animate-ping"></span>
+                  <span>⏳ Préparation voix Reptincel...</span>
+                </span>
+              </div>
+              <p class="text-[11px] sm:text-xs text-neutral-400 font-sport mt-0.5">
+                Cycle S1→S8 • Tempo 20X1 • Coach IA <strong class="text-flame" id="header-nickname-display">REPTINCEL</strong> 300%
+              </p>
+            </div>
+          </div>
+
+          <!-- Mobile Quick Voice Test + Settings Trigger -->
+          <div class="flex xl:hidden items-center gap-1.5 shrink-0">
+            <button onclick="testCoachReptincelDirect()" id="mobile-test-reptincel-btn" class="flex items-center gap-1 px-2.5 py-2 rounded-xl bg-gradient-to-r from-flame to-orange-500 text-white font-sport font-extrabold text-xs shadow-[0_0_16px_rgba(255,85,0,0.4)] active:scale-95 transition">
+              <span>🔥</span>
+              <span>TEST VOIX</span>
+            </button>
+            <button onclick="openAudioDrawer()" class="p-2 rounded-xl bg-carbon-800 border border-white/15 text-neutral-200 hover:text-volt transition" title="Réglages Son & Voix IA">
+              <i data-lucide="sliders" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- View Switcher + Desktop Direct Coach Reptincel Bar -->
+        <div class="flex flex-wrap items-center justify-between xl:justify-end gap-2.5">
+          <!-- 3 Main Views -->
+          <nav class="flex items-center p-1 rounded-xl bg-carbon-850 border border-white/[0.09] w-full sm:w-auto">
+            <button id="tab-focus" onclick="setViewMode('focus')" class="flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-sport font-bold uppercase tracking-wide transition-all">
+              <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+              <span>Vue Séance</span>
+            </button>
+            <button id="tab-grid" onclick="setViewMode('grid')" class="flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-sport font-bold uppercase tracking-wide transition-all">
+              <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+              <span>Grille Hebdo</span>
+            </button>
+            <button id="tab-analytics" onclick="setViewMode('analytics')" class="flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-sport font-bold uppercase tracking-wide transition-all">
+              <i data-lucide="trending-up" class="w-3.5 h-3.5"></i>
+              <span>Progression</span>
+            </button>
+          </nav>
+
+          <!-- Desktop Coach Reptincel Direct Test + Settings -->
+          <div class="hidden xl:flex items-center gap-1.5 p-1 rounded-xl bg-carbon-850 border border-flame/40">
+            <button onclick="openAudioDrawer()" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg hover:bg-white/[0.06] text-xs font-sport font-bold text-volt transition">
+              <i data-lucide="sliders" class="w-3.5 h-3.5 text-flame"></i>
+              <span id="header-sound-summary">🔥 COACH REPTINCEL • 250%</span>
+            </button>
+            <button onclick="testCoachReptincelDirect()" id="desktop-test-reptincel-btn" class="px-3 py-1.5 rounded-lg bg-gradient-to-r from-flame to-orange-500 text-white font-sport font-extrabold text-xs uppercase tracking-wider hover:brightness-110 active:scale-95 shadow-[0_0_15px_rgba(255,85,0,0.35)] transition flex items-center gap-1.5">
+              <span>🔥 TESTER COACH REPTINCEL</span>
+            </button>
+          </div>
+
+          <!-- Reset Button -->
+          <button onclick="openResetModal()" title="Réinitialiser les coches et notes modifiées" class="hidden sm:flex items-center gap-1 px-2.5 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.09] border border-white/10 text-xs text-neutral-400 hover:text-white transition">
+            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================= -->
+  <!-- MAIN WORKSPACE                                                          -->
+  <!-- ======================================================================= -->
+  <main class="max-w-7xl mx-auto px-3.5 sm:px-6 pt-4 space-y-4">
+
+    <!-- 4 DISTINCT SOUND PROFILES QUICK STRIP (1-CLICK TESTABLE EACH) -->
+    <section class="carbon-card rounded-2xl px-3.5 sm:px-4 py-2.5 border border-flame/30 flex flex-wrap items-center justify-between gap-2.5">
+      <div class="flex items-center gap-2 flex-wrap">
+        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-flame/15 border border-flame/40 font-mono text-[10px] font-extrabold text-flame uppercase">
+          <span>GYM-PROOF 300%</span>
+        </span>
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <button onclick="quickSelectAndTestProfile('coach')" id="pill-prof-coach" class="px-2.5 py-1.5 rounded-xl text-[11px] font-sport font-bold transition border">
+            🔥 Coach Reptincel (Voix IA)
+          </button>
+          <button onclick="quickSelectAndTestProfile('buzzer')" id="pill-prof-buzzer" class="px-2.5 py-1.5 rounded-xl text-[11px] font-sport font-bold transition border">
+            🚨 Buzzer Box CrossFit
+          </button>
+          <button onclick="quickSelectAndTestProfile('gong')" id="pill-prof-gong" class="px-2.5 py-1.5 rounded-xl text-[11px] font-sport font-bold transition border">
+            🔔 Gong Boxing & Sirène
+          </button>
+          <button onclick="quickSelectAndTestProfile('klaxon')" id="pill-prof-klaxon" class="px-2.5 py-1.5 rounded-xl text-[11px] font-sport font-bold transition border">
+            📢 Klaxon Hardcore Stade
+          </button>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 ml-auto">
+        <button onclick="testActiveProfileSound()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-volt/15 hover:bg-volt text-volt hover:text-carbon-950 border border-volt/45 font-sport font-extrabold text-xs transition">
+          <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+          <span>TESTER PROFIL ACTIF</span>
+        </button>
+        <button onclick="openAudioDrawer()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 font-sport font-semibold text-xs text-white transition">
+          <i data-lucide="mic" class="w-3.5 h-3.5 text-flame"></i>
+          <span>Voix & Volume (<span id="strip-boost-val" class="text-volt font-mono">250%</span>)</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- WEEK TIMELINE SELECTOR (S1 -> S8) -->
+    <section id="week-timeline-section" class="space-y-2.5">
+      <div class="flex items-center justify-between flex-wrap gap-2">
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-sport uppercase tracking-wider text-neutral-400">Périodisation S1 → S8</span>
+          <span class="text-neutral-600">•</span>
+          <span id="cycle-indicator" class="text-xs font-sport font-bold text-volt">Cycle 1</span>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <span class="text-xs text-neutral-400">Complétion <strong id="week-label-short" class="font-mono text-white">S4</strong> :</span>
+          <div class="w-24 sm:w-32 h-2 rounded-full bg-carbon-800 overflow-hidden border border-white/10">
+            <div id="week-progress-bar" class="h-full bg-volt transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <span id="week-progress-pct" class="text-xs font-mono font-bold text-volt">0%</span>
+        </div>
+      </div>
+
+      <!-- Horizontal Weeks Cards -->
+      <div id="weeks-container" class="flex items-stretch gap-2.5 overflow-x-auto no-scrollbar pb-1">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- WEEK SUMMARY BANNER & S4 INTERACTIVE SWITCH -->
+    <section id="week-banner" class="carbon-card rounded-2xl p-4 sm:p-5">
+      <!-- Populated by JS -->
+    </section>
+
+    <!-- DYNAMIC VIEW CONTAINER (FOCUS / GRID / ANALYTICS) -->
+    <div id="view-container" class="animate-view"></div>
+
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- FULLSCREEN FLASH ALARM MODAL AT 00:00 (REPTINCEL EDITION)               -->
+  <!-- ======================================================================= -->
+  <div id="fullscreen-alarm-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/88 backdrop-blur-md">
+    <div class="max-w-xl w-full rounded-3xl overflow-hidden shadow-[0_0_95px_rgba(255,85,0,0.75)] border-4 border-volt animate-view">
+      <div class="reptincel-flash-banner p-6 sm:p-9 text-center">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-black/85 text-volt font-mono text-xs font-extrabold uppercase tracking-widest mb-3">
+          <span>⚡ 00:00 • FIN DE RÉCUPÉRATION ⚡</span>
+        </div>
+        <h2 id="alarm-modal-headline" class="font-display text-5xl sm:text-7xl tracking-wide uppercase leading-none mb-2">
+          🔥 REPTINCEL !
+        </h2>
+        <p id="alarm-modal-catchphrase" class="font-display text-3xl sm:text-4xl tracking-wide uppercase leading-tight">
+          BOUGE TON CUL, ÇA VA REPRENDRE !
+        </p>
+        <p id="alarm-modal-context" class="mt-3 font-mono text-xs sm:text-sm font-bold uppercase opacity-90 bg-black/25 inline-block px-3 py-1 rounded-lg">
+          SOUS LA BARRE MAINTENANT
+        </p>
+      </div>
+
+      <div class="bg-carbon-900 p-5 sm:p-6 space-y-3">
+        <button onclick="acknowledgeAlarm()" class="w-full py-5 rounded-2xl bg-volt hover:brightness-110 active:scale-[0.98] text-carbon-950 font-display text-3xl sm:text-4xl tracking-wider uppercase shadow-[0_0_32px_rgba(212,255,0,0.45)] transition flex items-center justify-center gap-3">
+          <span>🔥 J'Y VAIS / STOP ALARME</span>
+        </button>
+
+        <div class="grid grid-cols-2 gap-3">
+          <button onclick="addExtraRestFromAlarm(15)" class="py-3.5 rounded-xl bg-carbon-800 hover:bg-carbon-700 border border-white/15 font-sport font-bold text-sm text-recup transition">
+            +15s RÉCUP SUPPL.
+          </button>
+          <button onclick="addExtraRestFromAlarm(30)" class="py-3.5 rounded-xl bg-carbon-800 hover:bg-carbon-700 border border-white/15 font-sport font-bold text-sm text-neutral-200 transition">
+            +30s RÉCUP SUPPL.
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- AUDIO & GEMINI TTS VOICE DRAWER (« 🔥 RÉGLAGES COACH REPTINCEL 300% »)  -->
+  <!-- ======================================================================= -->
+  <div id="audio-drawer-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-sm">
+    <div class="carbon-elevated rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto p-5 sm:p-6 shadow-2xl border border-flame/45 animate-view space-y-5">
+      <!-- Header -->
+      <div class="flex items-center justify-between border-b border-white/10 pb-3.5">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-xl bg-flame/20 border border-flame/50 flex items-center justify-center text-2xl">
+            🔥
+          </div>
+          <div>
+            <h3 class="font-display text-2xl sm:text-3xl tracking-wide text-white leading-none">
+              STUDIO AUDIO & VOIX IA « COACH REPTINCEL »
+            </h3>
+            <p class="text-xs text-neutral-400">Vraie voix humaine Gemini TTS masterisée 0 dBFS • Zéro confusion avec le Buzzer</p>
+          </div>
+        </div>
+        <button onclick="closeAudioDrawer()" class="p-2 rounded-xl bg-white/5 hover:bg-white/10 text-neutral-300 hover:text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- 1. Volume Turbo Boost Slider (100% -> 300%) -->
+      <div class="p-4 rounded-2xl bg-carbon-950/90 border border-white/10 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <label for="boost-slider" class="text-xs sm:text-sm font-sport font-bold uppercase text-white flex items-center gap-2">
+            <span>🔊 Curseur Volume & Limiteur Brickwall DSP</span>
+          </label>
+          <span id="drawer-boost-badge" class="px-2.5 py-0.5 rounded-lg bg-volt text-carbon-950 font-mono text-sm font-extrabold">
+            250% TURBO
+          </span>
+        </div>
+        <input
+          id="boost-slider"
+          type="range"
+          min="100"
+          max="300"
+          step="10"
+          value="250"
+          onchange="onBoostSliderChange(this.value)"
+          oninput="previewBoostBadge(this.value)"
+          class="w-full turbo-slider"
+        />
+        <div class="flex justify-between text-[11px] font-mono text-neutral-400">
+          <span>100% (Drive 1.4×)</span>
+          <span class="text-volt">250% (Drive 2.6× Recommandé)</span>
+          <span class="text-flame font-bold">300% TURBO (Drive 3.4× MAX)</span>
+        </div>
+      </div>
+
+      <!-- 2. Coach Reptincel Customizer (Gemini TTS) -->
+      <div class="p-4 rounded-2xl bg-gradient-to-br from-flame/12 via-carbon-950 to-carbon-950 border border-flame/40 space-y-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="px-2 py-0.5 rounded bg-flame text-white font-mono text-[10px] font-extrabold uppercase">GEMINI IA TTS</span>
+            <h4 class="font-sport text-sm font-bold text-white uppercase">Personnalisation Voix Coach Reptincel</h4>
+          </div>
+          <span id="drawer-tts-status" class="font-mono text-[11px] text-volt">Prêt</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+          <div class="sm:col-span-4">
+            <label class="block text-[10px] font-mono uppercase text-neutral-400 mb-1">Ton Surnom Pokémon / Athlète</label>
+            <input
+              id="input-tts-nickname"
+              type="text"
+              value="Reptincel"
+              class="w-full px-3 py-2 rounded-xl bg-carbon-900 border border-white/15 focus:border-flame focus:outline-none font-sport font-bold text-sm text-flame"
+            />
+          </div>
+          <div class="sm:col-span-8">
+            <label class="block text-[10px] font-mono uppercase text-neutral-400 mb-1">Cri de reprise à 00:00 (Voix seule + Sifflet sec)</label>
+            <input
+              id="input-tts-catchphrase"
+              type="text"
+              value="Bouge ton cul, ça va reprendre !"
+              class="w-full px-3 py-2 rounded-xl bg-carbon-900 border border-white/15 focus:border-flame focus:outline-none font-sport font-bold text-sm text-white"
+            />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+          <div class="sm:col-span-7">
+            <label class="block text-[10px] font-mono uppercase text-neutral-400 mb-1">Phrase Pré-alerte à -10 secondes</label>
+            <input
+              id="input-tts-prealert"
+              type="text"
+              value="Reptincel ! Dix secondes, sous la barre !"
+              class="w-full px-3 py-2 rounded-xl bg-carbon-900 border border-white/15 focus:border-flame focus:outline-none font-mono text-xs text-neutral-200"
+            />
+          </div>
+          <div class="sm:col-span-5">
+            <label class="block text-[10px] font-mono uppercase text-neutral-400 mb-1">Timbre Vocal IA Gemini</label>
+            <select
+              id="select-tts-voice"
+              onchange="applyCustomVoiceConfig(false)"
+              class="w-full px-3 py-2 rounded-xl bg-carbon-900 border border-white/15 focus:border-flame focus:outline-none font-sport font-bold text-xs text-volt"
+            >
+              <option value="Fenrir">🔥 Fenrir (Coach Vénère — Défaut)</option>
+              <option value="Orus">🪖 Orus (Coach Sergent Autoritaire)</option>
+              <option value="Puck">⚡ Puck (Coach Explosif & Rapide)</option>
+              <option value="Kore">💪 Kore (Coach Féminine Énergique)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 pt-1">
+          <button onclick="applyCustomVoiceConfig(true)" id="btn-generate-test-voice" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-flame to-orange-500 hover:brightness-110 text-white font-sport font-extrabold text-xs uppercase tracking-wider shadow-[0_0_18px_rgba(255,85,0,0.35)] transition">
+            <span>🔥 GÉNÉRER & TESTER LA VOIX REPTINCEL</span>
+          </button>
+          <button onclick="testPreAlertVoiceDirect()" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-white/[0.07] hover:bg-white/[0.13] border border-white/15 text-xs font-sport font-bold text-neutral-200 transition">
+            <span>⏱️ Tester voix -10s</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 3. 4 Distinct Sound Profiles (1-click testable) -->
+      <div class="space-y-2.5">
+        <span class="text-xs font-sport font-bold uppercase tracking-wider text-neutral-300">
+          Les 4 Profils Sonores 100% Distincts (Cliquez pour activer & écouter)
+        </span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="drawer-profiles-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- 4. Repetition Mode at 00:00 -->
+      <div class="space-y-2">
+        <span class="text-xs font-sport font-bold uppercase tracking-wider text-neutral-300">Répétition à 00:00 (Espacée de 3.8s pour ne jamais couper la voix)</span>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2" id="drawer-insistence-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- 5. Toggles (-10s pre-alert, 3-2-1 countdown, Fullscreen Flash, Vibrate/WakeLock) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <button onclick="toggleAudioFlag('preAlert10s')" id="flag-preAlert10s" class="p-3 rounded-xl border text-left transition flex items-center justify-between">
+          <div>
+            <div class="text-xs font-sport font-bold text-white">Pré-alerte à -10 secondes</div>
+            <div class="text-[11px] text-neutral-400">Voix « Dix secondes sous la barre ! » ou double bip</div>
+          </div>
+          <span class="status-dot w-6 h-6 rounded-lg flex items-center justify-center font-mono text-xs"></span>
+        </button>
+
+        <button onclick="toggleAudioFlag('countdown321')" id="flag-countdown321" class="p-3 rounded-xl border text-left transition flex items-center justify-between">
+          <div>
+            <div class="text-xs font-sport font-bold text-white">Décompte 3 - 2 - 1</div>
+            <div class="text-[11px] text-neutral-400">Ticks francs sur les 3 dernières secondes</div>
+          </div>
+          <span class="status-dot w-6 h-6 rounded-lg flex items-center justify-center font-mono text-xs"></span>
+        </button>
+
+        <button onclick="toggleAudioFlag('flashModal')" id="flag-flashModal" class="p-3 rounded-xl border text-left transition flex items-center justify-between">
+          <div>
+            <div class="text-xs font-sport font-bold text-white">Flash Plein Écran REPTINCEL</div>
+            <div class="text-[11px] text-neutral-400">Affiche « BOUGE TON CUL, ÇA VA REPRENDRE ! »</div>
+          </div>
+          <span class="status-dot w-6 h-6 rounded-lg flex items-center justify-center font-mono text-xs"></span>
+        </button>
+
+        <button onclick="toggleAudioFlag('vibrate')" id="flag-vibrate" class="p-3 rounded-xl border text-left transition flex items-center justify-between">
+          <div>
+            <div class="text-xs font-sport font-bold text-white">Vibration + Anti-Veille</div>
+            <div class="text-[11px] text-neutral-400">Vibreur mobile & écran maintenu allumé</div>
+          </div>
+          <span class="status-dot w-6 h-6 rounded-lg flex items-center justify-center font-mono text-xs"></span>
+        </button>
+      </div>
+
+      <button onclick="closeAudioDrawer()" class="w-full py-3 rounded-2xl bg-volt text-carbon-950 font-sport font-extrabold text-sm uppercase tracking-wider hover:brightness-110 transition">
+        Valider & Retourner sous la barre
+      </button>
+    </div>
+  </div>
+
+  <!-- TEMPO 20X1 EXPLANATION MODAL -->
+  <div id="tempo-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="carbon-elevated rounded-2xl max-w-md w-full p-6 shadow-2xl border border-volt/35 animate-view">
+      <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-2.5">
+          <span class="px-2.5 py-1 rounded-lg bg-volt/15 border border-volt/40 font-mono text-sm font-bold text-volt">TEMPO 20X1</span>
+          <h3 class="font-sport text-base font-bold text-white">Standard d'Exécution</h3>
+        </div>
+        <button onclick="closeTempoModal()" class="p-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-neutral-400 hover:text-white">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="grid grid-cols-2 gap-2.5 mb-5">
+        <div class="p-3 rounded-xl bg-carbon-950 border border-white/10">
+          <div class="text-xl font-mono font-bold text-volt">2 sec</div>
+          <div class="text-xs font-semibold text-white">Descente freinée</div>
+          <div class="text-[11px] text-neutral-400 mt-0.5">Phase excentrique contrôlée.</div>
+        </div>
+        <div class="p-3 rounded-xl bg-carbon-950 border border-white/10">
+          <div class="text-xl font-mono font-bold text-recup">0 sec</div>
+          <div class="text-xs font-semibold text-white">Zéro rebond passif</div>
+          <div class="text-[11px] text-neutral-400 mt-0.5">Transition immédiate tendue.</div>
+        </div>
+        <div class="p-3 rounded-xl bg-carbon-950 border border-white/10">
+          <div class="text-xl font-mono font-bold text-flame">X (Explosif)</div>
+          <div class="text-xs font-semibold text-white">Remontée maximale</div>
+          <div class="text-[11px] text-neutral-400 mt-0.5">Intention de vitesse maximale.</div>
+        </div>
+        <div class="p-3 rounded-xl bg-carbon-950 border border-white/10">
+          <div class="text-xl font-mono font-bold text-corep">1 sec</div>
+          <div class="text-xs font-semibold text-white">Verrouillage haut</div>
+          <div class="text-[11px] text-neutral-400 mt-0.5">Respiration & gainage solide.</div>
+        </div>
+      </div>
+      <button onclick="closeTempoModal()" class="w-full py-2.5 rounded-xl bg-volt text-carbon-950 font-sport font-extrabold text-xs uppercase tracking-wider">
+        Compris !
+      </button>
+    </div>
+  </div>
+
+  <!-- RESET CONFIRMATION MODAL -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="carbon-elevated rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-white/15 animate-view">
+      <div class="flex items-center gap-3 mb-3">
+        <div class="w-10 h-10 rounded-xl bg-flame/15 border border-flame/40 flex items-center justify-center text-flame">
+          <i data-lucide="rotate-ccw" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h3 class="font-sport text-base font-bold text-white">Réinitialiser les séances ?</h3>
+          <p class="text-xs text-neutral-400">Restaure le programme S1→S8 d'origine</p>
+        </div>
+      </div>
+      <p class="text-xs text-neutral-300 leading-relaxed mb-5">
+        Les séries cochées et notes modifiées seront remises à leur état initial (<strong class="text-white">S1 à S3</strong> historiques conservés avec leurs notes exactes).
+      </p>
+      <div class="flex items-center gap-2.5">
+        <button onclick="closeResetModal()" class="flex-1 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-neutral-300 text-xs font-semibold">
+          Annuler
+        </button>
+        <button onclick="confirmResetData()" class="flex-1 py-2.5 rounded-xl bg-flame text-white text-xs font-bold hover:brightness-110">
+          Réinitialiser
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- FLOATING GYM-PROOF REST TIMER DOCK (BOTTOM)                             -->
+  <!-- ======================================================================= -->
+  <div id="timer-dock" class="fixed bottom-2.5 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-1rem)] max-w-3xl">
+    <div class="carbon-elevated rounded-2xl p-2.5 sm:px-4 sm:py-3 shadow-[0_16px_50px_rgba(0,0,0,0.9)] border border-white/15 space-y-2">
+      <!-- Quick Presets Row (1'00, 1'30, 1'45, 2'00 + Plank presets) -->
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-1 overflow-x-auto no-scrollbar">
+          <span class="text-[10px] font-mono uppercase text-neutral-500 mr-1 hidden sm:inline">Récup rapide :</span>
+          <button onclick="startTimer(30, 'Effort / Récup 0:30')" class="px-2 py-0.5 rounded-md bg-white/[0.06] hover:bg-volt hover:text-carbon-950 font-mono text-[11px] font-bold text-neutral-300 transition shrink-0">0'30</button>
+          <button onclick="startTimer(60, 'Repos 1\'00 (Après WOD / Core)')" class="px-2.5 py-0.5 rounded-md bg-white/[0.08] hover:bg-volt hover:text-carbon-950 font-mono text-[11px] font-bold text-white transition shrink-0">1'00</button>
+          <button onclick="startTimer(90, 'Repos 1\'30 (Avant WOD)')" class="px-2.5 py-0.5 rounded-md bg-volt/15 hover:bg-volt hover:text-carbon-950 border border-volt/35 font-mono text-[11px] font-bold text-volt transition shrink-0">1'30</button>
+          <button onclick="startTimer(105, 'Repos 1\'45 (Anti-Vertige Jeudi)')" class="px-2.5 py-0.5 rounded-md bg-flame/15 hover:bg-flame hover:text-white border border-flame/35 font-mono text-[11px] font-bold text-flame transition shrink-0">1'45</button>
+          <button onclick="startTimer(120, 'Repos 2\'00 (Force / Sécurité WOD)')" class="px-2.5 py-0.5 rounded-md bg-white/[0.08] hover:bg-volt hover:text-carbon-950 font-mono text-[11px] font-bold text-white transition shrink-0">2'00</button>
+        </div>
+
+        <!-- WakeLock & Active Profile Pill -->
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span id="wakelock-indicator" class="hidden sm:inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-white/[0.04] text-[10px] font-mono text-neutral-500">
+            <i data-lucide="smartphone" class="w-3 h-3"></i>
+            <span>VEILLE OFF</span>
+          </span>
+          <button onclick="openAudioDrawer()" id="dock-sound-btn" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-flame/20 hover:bg-flame/30 border border-flame/45 font-mono text-[11px] font-bold text-flame transition">
+            <span>🔥 REPTINCEL 250%</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="w-full h-1.5 rounded-full bg-carbon-950 overflow-hidden">
+        <div id="timer-bar" class="h-full bg-volt transition-all duration-200" style="width: 0%"></div>
+      </div>
+
+      <!-- Timer Display & Transport Controls (-15s, +15s, Relancer, Play/Pause, STOP) -->
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <button onclick="testActiveProfileSound()" title="Tester l'alerte active maintenant" class="p-2 rounded-xl bg-flame/15 hover:bg-flame text-flame hover:text-white border border-flame/40 transition shrink-0">
+            <i data-lucide="volume-2" class="w-4 h-4"></i>
+          </button>
+          <div class="min-w-0">
+            <div class="flex items-baseline gap-2">
+              <span id="timer-display" class="font-mono text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-none">00:00</span>
+              <span id="timer-status-badge" class="text-[10px] font-mono font-bold uppercase px-1.5 py-0.5 rounded bg-white/5 text-neutral-400">PRÊT</span>
+            </div>
+            <p id="timer-label" class="text-[11px] text-neutral-400 truncate mt-0.5">Cochez R1..R5 pour lancer la récup automatiquement</p>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+          <button onclick="adjustTimer(-15)" class="px-2 py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 font-mono text-xs font-bold text-neutral-200 transition" title="-15 secondes">
+            -15s
+          </button>
+          <button onclick="adjustTimer(15)" class="px-2 py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 font-mono text-xs font-bold text-neutral-200 transition" title="+15 secondes">
+            +15s
+          </button>
+          <button onclick="restartLastTimer()" class="p-2 sm:px-2.5 sm:py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 font-sport text-xs font-bold text-recup transition flex items-center gap-1" title="Relancer la dernière durée">
+            <i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i>
+            <span class="hidden md:inline">Relancer</span>
+          </button>
+          <button onclick="togglePauseTimer()" id="timer-pause-btn" class="p-2.5 rounded-xl bg-volt text-carbon-950 hover:brightness-110 transition font-bold shadow-[0_0_15px_rgba(212,255,0,0.28)]" title="Lecture / Pause">
+            <i data-lucide="play" class="w-4 h-4 fill-carbon-950"></i>
+          </button>
+          <button onclick="stopTimer()" title="STOP" class="px-2.5 py-2 rounded-xl bg-flame/20 hover:bg-flame text-flame hover:text-white border border-flame/35 font-mono text-xs font-extrabold transition">
+            STOP
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- COMPLETE JAVASCRIPT: GEMINI TTS + 300% DSP MASTERING + S1-S8 ENGINE     -->
+  <!-- ======================================================================= -->
+  <script>
+    // =========================================================================
+    // 1. DISTINCT SOUND PROFILES & GEMINI TTS + 300% BRICKWALL DSP ARCHITECTURE
+    // =========================================================================
+    const SOUND_PROFILES = {
+      coach: {
+        id: "coach",
+        short: "COACH REPTINCEL",
+        title: "🔥 Coach Reptincel (Voix IA)",
+        desc: "Double coup de sifflet d'arbitre sec (0.24s) + VRAIE VOIX IA Gemini masterisée 300% : « Reptincel ! Bouge ton cul, ça va reprendre ! ». Zéro buzzer !"
+      },
+      buzzer: {
+        id: "buzzer",
+        short: "BUZZER BOX",
+        title: "🚨 Buzzer Box CrossFit",
+        desc: "Vrai buzzer grave/médium rugueux d'horloge murale de box (145 Hz + 290 Hz + 435 Hz dents de scie saturées, 3 salves franches)."
+      },
+      gong: {
+        id: "gong",
+        short: "GONG & SIRÈNE",
+        title: "🔔 Gong Boxing & Sirène",
+        desc: "Triple cloche de ring métallique par synthèse FM + montée de sirène énergique."
+      },
+      klaxon: {
+        id: "klaxon",
+        short: "KLAXON STADE",
+        title: "📢 Klaxon Hardcore Stade",
+        desc: "Air-horn multiphonique ultra-perçant de stade (380 Hz + 475 Hz + 570 Hz)."
+      }
+    };
+
+    const INSISTENCE_MODES = [
+      { id: "single", title: "1 fois", desc: "1 appel net & puissant" },
+      { id: "triple", title: "3 salves (Espacées 3.8s)", desc: "Ne coupe jamais la phrase" },
+      { id: "loop", title: "Boucle jusqu'à STOP", desc: "Relance toutes les 4.0s" }
+    ];
+
+    // Web Audio Context (strictly for non-voice instruments & ultra-short referee whistle)
+    let audioCtx = null;
+    let fxLimiter = null;
+    let fxGain = null;
+
+    // Gemini TTS RAM & IndexedDB Cache (stores raw PCM16 + sampleRate so boost slider re-masters instantly!)
+    const rawPcmRamCache = new Map();     // cacheKey -> { pcm16: Int16Array, sampleRate: number }
+    const masteredWavUrlCache = new Map(); // `${cacheKey}_boost${boostPct}` -> objectURL
+    const inflightTtsPromises = new Map(); // cacheKey -> Promise
+
+    let ttsReadyState = "loading"; // 'loading' | 'ready' | 'fallback'
+    let alarmRepeatInterval = null;
+    let alarmAutoStopTimeout = null;
+    let pendingVoiceTimeout = null;
+    let wakeLockSentinel = null;
+    let audioElementUnlocked = false;
+
+    // Unlock both WebAudio and the single HTML5 <audio> channel on first user gesture
+    function unlockAudioChannels() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!audioCtx && AudioCtx) {
+          audioCtx = new AudioCtx();
+          fxLimiter = audioCtx.createDynamicsCompressor();
+          fxLimiter.threshold.setValueAtTime(-22, audioCtx.currentTime);
+          fxLimiter.knee.setValueAtTime(3, audioCtx.currentTime);
+          fxLimiter.ratio.setValueAtTime(16, audioCtx.currentTime);
+          fxLimiter.attack.setValueAtTime(0.001, audioCtx.currentTime);
+          fxLimiter.release.setValueAtTime(0.07, audioCtx.currentTime);
+
+          fxGain = audioCtx.createGain();
+          syncFxGainNode();
+          fxGain.connect(fxLimiter);
+          fxLimiter.connect(audioCtx.destination);
+        }
+        if (audioCtx && audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+
+        // Pre-unlock single <audio> element with tiny silent WAV once
+        if (!audioElementUnlocked) {
+          const player = document.getElementById("single-voice-player");
+          if (player && player.paused) {
+            player.muted = true;
+            player.src = "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA";
+            const p = player.play();
+            if (p && typeof p.then === "function") {
+              p.then(() => {
+                player.pause();
+                player.muted = false;
+                audioElementUnlocked = true;
+              }).catch(() => {
+                player.muted = false;
+              });
+            } else {
+              player.muted = false;
+            }
+          }
+        }
+      } catch (e) {}
+    }
+
+    function syncFxGainNode() {
+      if (!fxGain || !audioCtx) return;
+      const g = (appState.audio.boostPct / 100) * 1.15;
+      fxGain.gain.setValueAtTime(g, audioCtx.currentTime);
+    }
+
+    // -------------------------------------------------------------------------
+    // INDEXEDDB CACHE FOR GEMINI TTS RAW PCM (0ms LATENCY ACROSS RELOADS)
+    // -------------------------------------------------------------------------
+    const IDB_NAME = "ReptincelVoiceCacheDB";
+    const IDB_STORE = "pcmClips";
+
+    function openVoiceDB() {
+      return new Promise((resolve, reject) => {
+        if (!("indexedDB" in window)) return reject(new Error("No IndexedDB"));
+        const req = indexedDB.open(IDB_NAME, 1);
+        req.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains(IDB_STORE)) {
+            db.createObjectStore(IDB_STORE);
+          }
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function loadPcmFromIDB(key) {
+      try {
+        const db = await openVoiceDB();
+        return await new Promise((resolve, reject) => {
+          const tx = db.transaction(IDB_STORE, "readonly");
+          const req = tx.objectStore(IDB_STORE).get(key);
+          req.onsuccess = () => resolve(req.result || null);
+          req.onerror = () => reject(req.error);
+        });
+      } catch (e) {
+        return null;
+      }
+    }
+
+    async function savePcmToIDB(key, record) {
+      try {
+        const db = await openVoiceDB();
+        await new Promise((resolve, reject) => {
+          const tx = db.transaction(IDB_STORE, "readwrite");
+          const req = tx.objectStore(IDB_STORE).put(record, key);
+          req.onsuccess = () => resolve();
+          req.onerror = () => reject(req.error);
+        });
+      } catch (e) {}
+    }
+
+    // -------------------------------------------------------------------------
+    // GEMINI 2.5 FLASH TTS FETCH WITH EXPONENTIAL BACKOFF
+    // -------------------------------------------------------------------------
+    function base64ToInt16Array(b64) {
+      const bin = atob(b64);
+      const len = bin.length;
+      const bytes = new Uint8Array(len);
+      for (let i = 0; i < len; i++) {
+        bytes[i] = bin.charCodeAt(i);
+      }
+      return new Int16Array(bytes.buffer);
+    }
+
+    function getTtsCacheKey(voiceName, spokenText) {
+      return `v1_${voiceName}_${spokenText.trim()}`;
+    }
+
+    async function fetchGeminiTtsRawPcm(voiceName, spokenText) {
+      const cacheKey = getTtsCacheKey(voiceName, spokenText);
+
+      // 1. Check RAM cache
+      if (rawPcmRamCache.has(cacheKey)) {
+        return rawPcmRamCache.get(cacheKey);
+      }
+
+      // 2. Check IndexedDB persistent cache
+      const fromDb = await loadPcmFromIDB(cacheKey);
+      if (fromDb && fromDb.pcmBuffer && fromDb.sampleRate) {
+        const record = {
+          pcm16: new Int16Array(fromDb.pcmBuffer),
+          sampleRate: fromDb.sampleRate
+        };
+        rawPcmRamCache.set(cacheKey, record);
+        return record;
+      }
+
+      // 3. Deduplicate concurrent requests for the exact same phrase
+      if (inflightTtsPromises.has(cacheKey)) {
+        return inflightTtsPromises.get(cacheKey);
+      }
+
+      const fetchPromise = (async () => {
+        const apiKey = ""; // Canvas runtime injects key automatically
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${apiKey}`;
+
+        const promptText = `Dis avec une voix de coach sportif français ultra énergique, autoritaire et motivant qui crie fort dans une salle de CrossFit : ${spokenText}`;
+
+        const payload = {
+          contents: [{ parts: [{ text: promptText }] }],
+          generationConfig: {
+            responseModalities: ["AUDIO"],
+            speechConfig: {
+              voiceConfig: {
+                prebuiltVoiceConfig: { voiceName: voiceName }
+              }
+            }
+          }
+        };
+
+        const delays = [1000, 2000, 4000];
+        let lastErr = null;
+
+        for (let attempt = 0; attempt <= delays.length; attempt++) {
+          try {
+            const resp = await fetch(apiUrl, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload)
+            });
+
+            if (!resp.ok) {
+              throw new Error(`HTTP ${resp.status}`);
+            }
+
+            const result = await resp.json();
+            const part = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData && p.inlineData.data);
+            const audioData = part?.inlineData?.data;
+            const mimeType = part?.inlineData?.mimeType || "audio/L16;rate=24000";
+
+            if (!audioData) {
+              throw new Error("Empty inlineData audio");
+            }
+
+            const rateMatch = mimeType.match(/rate=(\d+)/i);
+            const sampleRate = rateMatch ? parseInt(rateMatch[1], 10) : 24000;
+            const pcm16 = base64ToInt16Array(audioData);
+
+            const record = { pcm16, sampleRate };
+            rawPcmRamCache.set(cacheKey, record);
+            savePcmToIDB(cacheKey, {
+              pcmBuffer: pcm16.buffer.slice(0),
+              sampleRate
+            });
+            return record;
+          } catch (err) {
+            lastErr = err;
+            if (attempt < delays.length) {
+              await new Promise(r => setTimeout(r, delays[attempt]));
+            }
+          }
+        }
+        throw lastErr || new Error("TTS failed");
+      })();
+
+      inflightTtsPromises.set(cacheKey, fetchPromise);
+      try {
+        const res = await fetchPromise;
+        inflightTtsPromises.delete(cacheKey);
+        return res;
+      } catch (e) {
+        inflightTtsPromises.delete(cacheKey);
+        throw e;
+      }
+    }
+
+    // -------------------------------------------------------------------------
+    // 300% DSP MASTERING ON 16-BIT PCM (+5dB @ 2200Hz PRESENCE + TANH BRICKWALL)
+    // -------------------------------------------------------------------------
+    function masterPcmTo0dBFSWavUrl(cacheKey, pcm16, sampleRate, boostPct) {
+      const wavKey = `${cacheKey}_b${boostPct}`;
+      if (masteredWavUrlCache.has(wavKey)) {
+        return masteredWavUrlCache.get(wavKey);
+      }
+
+      const n = pcm16.length;
+      const floats = new Float32Array(n);
+
+      // Step 1: Convert to float [-1, 1] and find peak
+      let peak = 0.001;
+      for (let i = 0; i < n; i++) {
+        const v = pcm16[i] / 32768.0;
+        floats[i] = v;
+        const av = Math.abs(v);
+        if (av > peak) peak = av;
+      }
+      const normGain = 1.0 / peak;
+
+      // Step 2: Biquad Peaking EQ (+5.5 dB vocal presence boost @ 2200 Hz, Q = 1.15)
+      const f0 = 2200;
+      const Q = 1.15;
+      const dBgain = 5.5;
+      const A = Math.pow(10, dBgain / 40);
+      const w0 = (2 * Math.PI * f0) / sampleRate;
+      const alpha = Math.sin(w0) / (2 * Q);
+      const cosw0 = Math.cos(w0);
+
+      const b0 = 1 + alpha * A;
+      const b1 = -2 * cosw0;
+      const b2 = 1 - alpha * A;
+      const a0 = 1 + alpha / A;
+      const a1 = -2 * cosw0;
+      const a2 = 1 - alpha / A;
+
+      const cb0 = b0 / a0, cb1 = b1 / a0, cb2 = b2 / a0;
+      const ca1 = a1 / a0, ca2 = a2 / a0;
+
+      // Step 3: Map Boost Slider (100% -> drive 1.4, 250% -> drive 2.6, 300% -> drive 3.4)
+      let drive = 1.4 + ((boostPct - 100) / 200) * 2.0;
+      drive = Math.max(1.2, Math.min(3.6, drive));
+      const makeupNorm = 0.985 / Math.tanh(drive);
+
+      // Encode directly into 16-bit mono WAV container
+      const wavBuffer = new ArrayBuffer(44 + n * 2);
+      const view = new DataView(wavBuffer);
+      const writeStr = (off, s) => {
+        for (let i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i));
+      };
+
+      writeStr(0, "RIFF");
+      view.setUint32(4, 36 + n * 2, true);
+      writeStr(8, "WAVE");
+      writeStr(12, "fmt ");
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true); // PCM
+      view.setUint16(22, 1, true); // Mono
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * 2, true);
+      view.setUint16(32, 2, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, "data");
+      view.setUint32(40, n * 2, true);
+
+      let x1 = 0, x2 = 0, y1 = 0, y2 = 0;
+      for (let i = 0; i < n; i++) {
+        const x0 = floats[i] * normGain;
+        const y0 = cb0 * x0 + cb1 * x1 + cb2 * x2 - ca1 * y1 - ca2 * y2;
+        x2 = x1; x1 = x0;
+        y2 = y1; y1 = y0;
+
+        // Brickwall soft-clip maximizer so every syllable punches at 0 dBFS RMS
+        let out = Math.tanh(y0 * drive) * makeupNorm;
+        if (out > 0.995) out = 0.995;
+        if (out < -0.995) out = -0.995;
+
+        view.setInt16(44 + i * 2, Math.floor(out * 32767), true);
+      }
+
+      const blob = new Blob([wavBuffer], { type: "audio/wav" });
+      const url = URL.createObjectURL(blob);
+      masteredWavUrlCache.set(wavKey, url);
+      return url;
+    }
+
+    // Preload both Main Reptincel Catchphrase & -10s Pre-Alert on startup
+    async function preloadCoachReptincelVoices() {
+      updateTtsBadgeUI("loading");
+      const voice = appState.audio.voiceName || "Fenrir";
+      const mainSpoken = `${appState.audio.nickname} ! ${appState.audio.catchphrase}`;
+      const preSpoken = appState.audio.preAlertPhrase || `${appState.audio.nickname} ! Dix secondes, sous la barre !`;
+
+      try {
+        const [mainRec, preRec] = await Promise.all([
+          fetchGeminiTtsRawPcm(voice, mainSpoken),
+          fetchGeminiTtsRawPcm(voice, preSpoken)
+        ]);
+
+        // Pre-build mastered WAV blobs at current boost level
+        masterPcmTo0dBFSWavUrl(getTtsCacheKey(voice, mainSpoken), mainRec.pcm16, mainRec.sampleRate, appState.audio.boostPct);
+        masterPcmTo0dBFSWavUrl(getTtsCacheKey(voice, preSpoken), preRec.pcm16, preRec.sampleRate, appState.audio.boostPct);
+
+        ttsReadyState = "ready";
+        updateTtsBadgeUI("ready");
+      } catch (err) {
+        ttsReadyState = "fallback";
+        updateTtsBadgeUI("fallback");
+      }
+    }
+
+    function updateTtsBadgeUI(state) {
+      const badge = document.getElementById("tts-status-badge");
+      const drawerStatus = document.getElementById("drawer-tts-status");
+      const nickUpper = (appState.audio.nickname || "REPTINCEL").toUpperCase();
+      const hdrNick = document.getElementById("header-nickname-display");
+      if (hdrNick) hdrNick.textContent = nickUpper;
+
+      if (!badge) return;
+      if (state === "loading") {
+        badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-flame/15 text-flame border border-flame/40";
+        badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-flame animate-ping"></span><span>⏳ Préparation voix ${appState.audio.nickname}...</span>`;
+        if (drawerStatus) drawerStatus.textContent = "⏳ Génération IA Gemini TTS en cours...";
+      } else if (state === "ready") {
+        badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-extrabold bg-volt/15 text-volt border border-volt/45";
+        badge.innerHTML = `<span>🔥 Voix ${appState.audio.nickname} ${appState.audio.boostPct}% PRÊTE</span>`;
+        if (drawerStatus) drawerStatus.textContent = `🔥 Voix IA en cache instantané (${appState.audio.boostPct}%)`;
+      } else {
+        badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-white/10 text-neutral-300 border border-white/20";
+        badge.innerHTML = `<span>🎙️ Voix Locale FR active (Fallback)</span>`;
+        if (drawerStatus) drawerStatus.textContent = "🎙️ Mode synthèse vocale FR locale de secours";
+      }
+    }
+
+    // Fallback French SpeechSynthesis ONLY if Gemini TTS network fails after retries
+    function playBrowserFrenchFallbackSpeech(text) {
+      if (!("speechSynthesis" in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = "fr-FR";
+        const voices = window.speechSynthesis.getVoices() || [];
+        const frVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("fr"));
+        if (frVoice) u.voice = frVoice;
+        u.volume = 1.0;
+        u.rate = 1.08;
+        u.pitch = 1.05;
+        window.speechSynthesis.speak(u);
+      } catch (e) {}
+    }
+
+    // Ultra-crisp Referee Double Whistle (0.24s total, 2850 Hz / 3150 Hz FM trill — ZERO BUZZER!)
+    function playRefereeWhistle240ms() {
+      unlockAudioChannels();
+      if (!audioCtx || !fxGain) return;
+      const now = audioCtx.currentTime;
+
+      // Two crisp 95ms referee whistle chirps separated by 50ms (= 0.24s total)
+      [0.0, 0.145].forEach((offset) => {
+        const t0 = now + offset;
+        const dur = 0.095;
+
+        const oscA = audioCtx.createOscillator();
+        const oscB = audioCtx.createOscillator();
+        const lfo = audioCtx.createOscillator();
+        const lfoGain = audioCtx.createGain();
+        const amp = audioCtx.createGain();
+
+        oscA.type = "sine";
+        oscB.type = "triangle";
+        oscA.frequency.setValueAtTime(2850, t0);
+        oscB.frequency.setValueAtTime(3150, t0);
+
+        // Pea-whistle fast 48 Hz trill modulation
+        lfo.type = "sine";
+        lfo.frequency.setValueAtTime(48, t0);
+        lfoGain.gain.setValueAtTime(140, t0);
+        lfo.connect(lfoGain);
+        lfoGain.connect(oscA.frequency);
+        lfoGain.connect(oscB.frequency);
+
+        amp.gain.setValueAtTime(0.001, t0);
+        amp.gain.linearRampToValueAtTime(0.65, t0 + 0.008);
+        amp.gain.setValueAtTime(0.65, t0 + dur - 0.015);
+        amp.gain.exponentialRampToValueAtTime(0.001, t0 + dur);
+
+        oscA.connect(amp);
+        oscB.connect(amp);
+        amp.connect(fxGain);
+
+        lfo.start(t0);
+        oscA.start(t0);
+        oscB.start(t0);
+        lfo.stop(t0 + dur + 0.01);
+        oscA.stop(t0 + dur + 0.01);
+        oscB.stop(t0 + dur + 0.01);
+      });
+    }
+
+    // Play Coach Reptincel Voice (Whistle 0.24s -> Pure Mastered Gemini TTS WAV on Single <audio>)
+    async function playCoachReptincelPhrase(spokenText, withWhistle = true) {
+      unlockAudioChannels();
+      if (pendingVoiceTimeout) {
+        clearTimeout(pendingVoiceTimeout);
+        pendingVoiceTimeout = null;
+      }
+
+      const player = document.getElementById("single-voice-player");
+      if (player) {
+        player.pause();
+        player.currentTime = 0;
+      }
+
+      if (withWhistle) {
+        playRefereeWhistle240ms();
+      }
+
+      const voice = appState.audio.voiceName || "Fenrir";
+      const cacheKey = getTtsCacheKey(voice, spokenText);
+
+      // Start or await Gemini TTS PCM so even if user clicks while loading, it waits & plays real AI voice
+      let record = rawPcmRamCache.get(cacheKey);
+      if (!record) {
+        updateTtsBadgeUI("loading");
+        try {
+          record = await fetchGeminiTtsRawPcm(voice, spokenText);
+          ttsReadyState = "ready";
+          updateTtsBadgeUI("ready");
+        } catch (err) {
+          ttsReadyState = "fallback";
+          updateTtsBadgeUI("fallback");
+          const delayMs = withWhistle ? 260 : 0;
+          pendingVoiceTimeout = setTimeout(() => {
+            playBrowserFrenchFallbackSpeech(spokenText);
+          }, delayMs);
+          return;
+        }
+      }
+
+      const wavUrl = masterPcmTo0dBFSWavUrl(cacheKey, record.pcm16, record.sampleRate, appState.audio.boostPct);
+      const startDelayMs = withWhistle ? 255 : 0; // Let the 0.24s whistle finish cleanly so 100% space is left for the voice!
+
+      pendingVoiceTimeout = setTimeout(() => {
+        if (!player) return;
+        player.pause();
+        player.muted = false;
+        player.volume = 1.0;
+        player.src = wavUrl;
+        const playPromise = player.play();
+        if (playPromise && typeof playPromise.catch === "function") {
+          playPromise.catch(() => {
+            playBrowserFrenchFallbackSpeech(spokenText);
+          });
+        }
+      }, startDelayMs);
+    }
+
+    // -------------------------------------------------------------------------
+    // THE OTHER 3 DISTINCT NON-VOCAL SOUND PROFILES (100% DIFFERENT TIMBRES)
+    // -------------------------------------------------------------------------
+    // Profile 2: True Rugged Low/Mid CrossFit Box Wall Buzzer (145 + 290 + 435 Hz saturated sawtooths)
+    function playProfileBuzzerBox() {
+      unlockAudioChannels();
+      syncFxGainNode();
+      if (!audioCtx || !fxGain) return;
+
+      const waveshaper = audioCtx.createWaveShaper();
+      const curve = new Float32Array(256);
+      for (let i = 0; i < 256; i++) {
+        const x = (i * 2) / 256 - 1;
+        curve[i] = Math.tanh(x * 4.2);
+      }
+      waveshaper.curve = curve;
+      waveshaper.connect(fxGain);
+
+      // 3 heavy wall-clock blasts
+      [0.0, 0.54, 1.08].forEach((offset, idx) => {
+        const dur = idx === 2 ? 0.65 : 0.44;
+        const t0 = audioCtx.currentTime + offset;
+        const g = audioCtx.createGain();
+        g.gain.setValueAtTime(0.001, t0);
+        g.gain.linearRampToValueAtTime(0.85, t0 + 0.01);
+        g.gain.setValueAtTime(0.85, t0 + dur - 0.02);
+        g.gain.exponentialRampToValueAtTime(0.001, t0 + dur);
+        g.connect(waveshaper);
+
+        [145, 290, 435].forEach((freq) => {
+          const osc = audioCtx.createOscillator();
+          osc.type = "sawtooth";
+          osc.frequency.setValueAtTime(freq, t0);
+          osc.connect(g);
+          osc.start(t0);
+          osc.stop(t0 + dur + 0.01);
+        });
+      });
+    }
+
+    // Profile 3: Metallic FM Boxing Ring Bell (3 hits) + Rising Siren
+    function playProfileGongSiren() {
+      unlockAudioChannels();
+      syncFxGainNode();
+      if (!audioCtx || !fxGain) return;
+
+      // 3 metallic inharmonic FM ring bell strikes
+      [0.0, 0.34, 0.68].forEach((offset) => {
+        const t0 = audioCtx.currentTime + offset;
+        const dur = 0.45;
+        [880, 1345, 1975, 2640].forEach((f, i) => {
+          const osc = audioCtx.createOscillator();
+          const g = audioCtx.createGain();
+          osc.type = i % 2 === 0 ? "sine" : "triangle";
+          osc.frequency.setValueAtTime(f, t0);
+          g.gain.setValueAtTime(0.45 / (i + 1), t0);
+          g.gain.exponentialRampToValueAtTime(0.001, t0 + dur);
+          osc.connect(g);
+          g.connect(fxGain);
+          osc.start(t0);
+          osc.stop(t0 + dur + 0.01);
+        });
+      });
+
+      // Rising energetic siren
+      const ts = audioCtx.currentTime + 1.06;
+      const siren = audioCtx.createOscillator();
+      const sg = audioCtx.createGain();
+      siren.type = "sawtooth";
+      siren.frequency.setValueAtTime(680, ts);
+      siren.frequency.exponentialRampToValueAtTime(1760, ts + 0.72);
+      sg.gain.setValueAtTime(0.75, ts);
+      sg.gain.exponentialRampToValueAtTime(0.001, ts + 0.76);
+      siren.connect(sg);
+      sg.connect(fxGain);
+      siren.start(ts);
+      siren.stop(ts + 0.78);
+    }
+
+    // Profile 4: Stadium Multiphonic Air-Horn (380 + 475 + 570 Hz)
+    function playProfileStadiumKlaxon() {
+      unlockAudioChannels();
+      syncFxGainNode();
+      if (!audioCtx || !fxGain) return;
+
+      // 2 short blasts + 1 long stadium air-horn blast
+      const pattern = [
+        { start: 0.0, dur: 0.24 },
+        { start: 0.31, dur: 0.24 },
+        { start: 0.62, dur: 0.92 }
+      ];
+      pattern.forEach(({ start, dur }) => {
+        const t0 = audioCtx.currentTime + start;
+        const g = audioCtx.createGain();
+        g.gain.setValueAtTime(0.001, t0);
+        g.gain.linearRampToValueAtTime(0.92, t0 + 0.015);
+        g.gain.setValueAtTime(0.92, t0 + dur - 0.03);
+        g.gain.exponentialRampToValueAtTime(0.001, t0 + dur);
+        g.connect(fxGain);
+
+        [380, 475, 570, 950].forEach((freq, idx) => {
+          const osc = audioCtx.createOscillator();
+          osc.type = idx === 3 ? "square" : "sawtooth";
+          osc.frequency.setValueAtTime(freq, t0);
+          osc.connect(g);
+          osc.start(t0);
+          osc.stop(t0 + dur + 0.02);
+        });
+      });
+    }
+
+    // Play 1 full salvo of whichever profile is currently active
+    function playActiveProfileSalvoOnce() {
+      const prof = appState.audio.profile;
+      if (prof === "coach") {
+        const mainSpoken = `${appState.audio.nickname} ! ${appState.audio.catchphrase}`;
+        playCoachReptincelPhrase(mainSpoken, true);
+      } else if (prof === "buzzer") {
+        playProfileBuzzerBox();
+      } else if (prof === "gong") {
+        playProfileGongSiren();
+      } else if (prof === "klaxon") {
+        playProfileStadiumKlaxon();
+      }
+
+      if (appState.audio.vibrate && navigator.vibrate) {
+        navigator.vibrate([420, 130, 420, 130, 620]);
+      }
+    }
+
+    // Pre-alert at -10s
+    function triggerPreAlert10s() {
+      if (!appState.audio.preAlert10s) return;
+      unlockAudioChannels();
+      if (appState.audio.profile === "coach") {
+        const preSpoken = appState.audio.preAlertPhrase || `${appState.audio.nickname} ! Dix secondes, sous la barre !`;
+        playCoachReptincelPhrase(preSpoken, false);
+      } else if (audioCtx && fxGain) {
+        [0.0, 0.18].forEach((off, i) => {
+          const t0 = audioCtx.currentTime + off;
+          const osc = audioCtx.createOscillator();
+          const g = audioCtx.createGain();
+          osc.type = "square";
+          osc.frequency.setValueAtTime(i === 0 ? 1600 : 2050, t0);
+          g.gain.setValueAtTime(0.65, t0);
+          g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.13);
+          osc.connect(g);
+          g.connect(fxGain);
+          osc.start(t0);
+          osc.stop(t0 + 0.14);
+        });
+      }
+      if (appState.audio.vibrate && navigator.vibrate) {
+        navigator.vibrate([130, 80, 130]);
+      }
+    }
+
+    // Crisp 3 - 2 - 1 countdown ticks
+    function triggerCountdownTick() {
+      if (!appState.audio.countdown321) return;
+      unlockAudioChannels();
+      if (!audioCtx || !fxGain) return;
+      const t0 = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const g = audioCtx.createGain();
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(1350, t0);
+      g.gain.setValueAtTime(0.65, t0);
+      g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.11);
+      osc.connect(g);
+      g.connect(fxGain);
+      osc.start(t0);
+      osc.stop(t0 + 0.12);
+    }
+
+    // Full 00:00 Alarm Sequence (spaced 3.8s in triple mode / 4.0s in loop mode so voice is NEVER cut!)
+    function triggerFullFinishAlarm(contextLabel) {
+      stopOngoingAlarmLoop();
+      playActiveProfileSalvoOnce();
+
+      const mode = appState.audio.insistence;
+      if (mode === "triple") {
+        let count = 1;
+        alarmRepeatInterval = setInterval(() => {
+          count++;
+          playActiveProfileSalvoOnce();
+          if (count >= 3) {
+            clearInterval(alarmRepeatInterval);
+            alarmRepeatInterval = null;
+          }
+        }, 3800);
+      } else if (mode === "loop") {
+        alarmRepeatInterval = setInterval(() => {
+          playActiveProfileSalvoOnce();
+        }, 4000);
+        alarmAutoStopTimeout = setTimeout(() => {
+          stopOngoingAlarmLoop();
+        }, 32000);
+      }
+
+      if (appState.audio.flashModal) {
+        const modal = document.getElementById("fullscreen-alarm-modal");
+        const nick = (appState.audio.nickname || "REPTINCEL").toUpperCase();
+        const phrase = (appState.audio.catchphrase || "BOUGE TON CUL, ÇA VA REPRENDRE !").toUpperCase();
+        document.getElementById("alarm-modal-headline").textContent = `🔥 ${nick} !`;
+        document.getElementById("alarm-modal-catchphrase").textContent = phrase;
+        document.getElementById("alarm-modal-context").textContent =
+          contextLabel ? `FIN DE RÉCUP • ${contextLabel}` : "SOUS LA BARRE MAINTENANT !";
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      }
+    }
+
+    function stopOngoingAlarmLoop() {
+      if (alarmRepeatInterval) {
+        clearInterval(alarmRepeatInterval);
+        alarmRepeatInterval = null;
+      }
+      if (alarmAutoStopTimeout) {
+        clearTimeout(alarmAutoStopTimeout);
+        alarmAutoStopTimeout = null;
+      }
+      if (pendingVoiceTimeout) {
+        clearTimeout(pendingVoiceTimeout);
+        pendingVoiceTimeout = null;
+      }
+      const player = document.getElementById("single-voice-player");
+      if (player) {
+        player.pause();
+        player.currentTime = 0;
+      }
+      if ("speechSynthesis" in window) {
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+      }
+      if (navigator.vibrate) {
+        try { navigator.vibrate(0); } catch (e) {}
+      }
+    }
+
+    function acknowledgeAlarm() {
+      stopOngoingAlarmLoop();
+      const modal = document.getElementById("fullscreen-alarm-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function addExtraRestFromAlarm(sec) {
+      acknowledgeAlarm();
+      startTimer(sec, `Récup supplémentaire +${sec}s`);
+    }
+
+    // Direct 1-click Header Button: ALWAYS tests Coach Reptincel AI Voice (switches to coach profile if needed)
+    async function testCoachReptincelDirect() {
+      stopOngoingAlarmLoop();
+      appState.audio.profile = "coach";
+      saveState();
+      syncAudioIndicators();
+
+      const desktopBtn = document.getElementById("desktop-test-reptincel-btn");
+      const mobileBtn = document.getElementById("mobile-test-reptincel-btn");
+      const origDesk = desktopBtn ? desktopBtn.innerHTML : "";
+      const origMob = mobileBtn ? mobileBtn.innerHTML : "";
+
+      const voice = appState.audio.voiceName || "Fenrir";
+      const mainSpoken = `${appState.audio.nickname} ! ${appState.audio.catchphrase}`;
+      const isCached = rawPcmRamCache.has(getTtsCacheKey(voice, mainSpoken));
+
+      if (!isCached) {
+        if (desktopBtn) desktopBtn.innerHTML = `<span>⏳ CHARGEMENT VOIX IA...</span>`;
+        if (mobileBtn) mobileBtn.innerHTML = `<span>⏳ IA...</span>`;
+      }
+
+      await playCoachReptincelPhrase(mainSpoken, true);
+
+      if (!isCached) {
+        if (desktopBtn) desktopBtn.innerHTML = origDesk;
+        if (mobileBtn) mobileBtn.innerHTML = origMob;
+      }
+    }
+
+    async function testPreAlertVoiceDirect() {
+      stopOngoingAlarmLoop();
+      readVoiceInputsIntoState();
+      const preSpoken = appState.audio.preAlertPhrase || `${appState.audio.nickname} ! Dix secondes, sous la barre !`;
+      await playCoachReptincelPhrase(preSpoken, false);
+    }
+
+    function testActiveProfileSound() {
+      stopOngoingAlarmLoop();
+      playActiveProfileSalvoOnce();
+    }
+
+    // WakeLock Screen Anti-Sleep
+    async function requestWakeLock() {
+      if (!appState.audio.vibrate) return;
+      if ("wakeLock" in navigator) {
+        try {
+          if (!wakeLockSentinel) {
+            wakeLockSentinel = await navigator.wakeLock.request("screen");
+            wakeLockSentinel.addEventListener("release", () => {
+              wakeLockSentinel = null;
+              updateWakeLockBadge();
+            });
+          }
+          updateWakeLockBadge();
+        } catch (e) {}
+      }
+    }
+
+    function releaseWakeLock() {
+      if (wakeLockSentinel) {
+        wakeLockSentinel.release().catch(() => {});
+        wakeLockSentinel = null;
+      }
+      updateWakeLockBadge();
+    }
+
+    function updateWakeLockBadge() {
+      const el = document.getElementById("wakelock-indicator");
+      if (!el) return;
+      if (wakeLockSentinel) {
+        el.className = "hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded bg-recup/15 border border-recup/35 text-[10px] font-mono font-bold text-recup";
+        el.innerHTML = `<i data-lucide="sun" class="w-3 h-3"></i><span>VEILLE BLOQUÉE</span>`;
+      } else {
+        el.className = "hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white/[0.04] text-[10px] font-mono text-neutral-500";
+        el.innerHTML = `<i data-lucide="smartphone" class="w-3 h-3"></i><span>ANTI-VEILLE</span>`;
+      }
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 2. COMPLETE PROGRAM DATA S1 -> S8 (EXACT S1-S3 + LOGICAL SUITE S4-S8)
+    // =========================================================================
+    const YT_SITUPS = "https://youtu.be/7g4WLksAR6Q?si=-DDcIdBj";
+    const YT_EZCURL = "https://youtu.be/OsdiiEDwXU4?si=fbmKiUP6J_DYGVno";
+
+    const PROGRAM_WEEKS = [
+      // ======================== S1 ========================
+      {
+        id: "S1",
+        num: 1,
+        dates: "23/11 au 29/11",
+        badgeType: "Historique",
+        cycle: "Cycle 1",
+        phase: "Full body hyper — Base (4×10)",
+        formatBadge: "4×10",
+        coachSummary: "Semaine 1 fondatrice en 4 rounds × 10 reps au tempo 20X1. Charges de base propres (« 70kl bien », « 50kl facile » sur RDL) et récupération cardio + bain froid le mercredi.",
+        days: {
+          lundi: {
+            name: "Lundi",
+            short: "LUN",
+            dispo: "Pas la",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s1_lun_1", reps: "10", name: "back squat", tempo: "20x1", defaultLoad: "70 kg", defaultNote: "70kl bien", restLabel: "1'30", restSec: 90 },
+                  { id: "s1_lun_2", reps: "10", name: "bench press", tempo: "20x1", defaultLoad: "60 kg", defaultNote: "60kl bien", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s1_lun_3", reps: "12", name: "db arnold press", tempo: "20x1", defaultLoad: "12 kg", defaultNote: "12kl bien", restLabel: "1'", restSec: 60 },
+                  { id: "s1_lun_4", reps: "12", name: "db hammer curl", tempo: "20x1", defaultLoad: "12 kg", defaultNote: "12kl bien", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s1_lun_5", reps: "10-20", name: "anchored sit ups avec db de 10 kg", defaultLoad: "DB 10 kg", defaultNote: "Très bien", video: YT_SITUPS, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mardi: {
+            name: "Mardi",
+            short: "MAR",
+            dispo: "Dispo Wod midi",
+            noteBanner: "Note tableur Mardi S1 : back suat run",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s1_mar_1", reps: "10", name: "seated strict press", tempo: "20x1", defaultLoad: "40 kg", defaultNote: "40kl bien", restLabel: "1'30", restSec: 90 },
+                  { id: "s1_mar_2", reps: "10", name: "romanian deadlift", tempo: "20x1", defaultLoad: "50 kg", defaultNote: "50kl facile", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s1_mar_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "back suat run", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s1_mar_3", reps: "24 step", name: "db walking lunges", defaultLoad: "15 kg", defaultNote: "15kl", restLabel: "1'", restSec: 60 },
+                  { id: "s1_mar_4", reps: "12", name: "db overhead triceps extension", tempo: "20x1", defaultLoad: "20 kg", defaultNote: "20kl", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 3,
+                exercises: [
+                  { id: "s1_mar_5", reps: "40\"/40\"", name: "side plank", defaultLoad: "Poids du corps", defaultNote: "", effortLabel: "40\" effort", effortSec: 40, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mercredi: {
+            name: "Mercredi",
+            short: "MER",
+            dispo: "Récup active & Bain froid",
+            blocks: [
+              {
+                type: "recovery",
+                title: "Cardio Easy & Froid",
+                rounds: 1,
+                exercises: [
+                  { id: "s1_mer_1", reps: "30'-40'", name: "bike erg easy", defaultLoad: "30'-40' easy", defaultNote: "Validé", restLabel: "1'", restSec: 60 },
+                  { id: "s1_mer_2", reps: "10'-15'", name: "de bain froid", defaultLoad: "10'-15'", defaultNote: "Validé", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          jeudi: {
+            name: "Jeudi",
+            short: "JEU",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s1_jeu_1", reps: "10/10", name: "barbell reverse lunges", tempo: "20x1", defaultLoad: "40 kg", defaultNote: "40kl moyen chaud", restLabel: "1'30", restSec: 90 },
+                  { id: "s1_jeu_2", reps: "10", name: "barbell bent over row", tempo: "20x1", defaultLoad: "40 kg", defaultNote: "40kl bien", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s1_jeu_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s1_jeu_3", reps: "12", name: "incline bench chest support bar ez curl", tempo: "20x1", defaultLoad: "Barre EZ", defaultNote: "", video: YT_EZCURL, restLabel: "1'", restSec: 60 },
+                  { id: "s1_jeu_4", reps: "12", name: "weighted ghd hip extension", tempo: "20x1", defaultLoad: "Lesté", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s1_jeu_5", reps: "20", name: "band hamstring curl", tempo: "20x1", defaultLoad: "Élastique", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s1_jeu_6", reps: "40\"-1'", name: "elbow plank", defaultLoad: "Poids du corps", defaultNote: "", effortLabel: "45\" effort", effortSec: 45, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          vendredi: {
+            name: "Vendredi",
+            short: "VEN",
+            dispo: "Dispo wod midi",
+            blocks: [
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s1_ven_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "recovery",
+                title: "Après le WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s1_ven_1", reps: "30min", name: "de bike erg allure easy", defaultLoad: "30min allure easy", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          }
+        }
+      },
+
+      // ======================== S2 ========================
+      {
+        id: "S2",
+        num: 2,
+        dates: "30/11 au 06/12",
+        badgeType: "Historique",
+        cycle: "Cycle 1",
+        phase: "Intensification Charges (4×8)",
+        formatBadge: "4×8",
+        coachSummary: "Semaine 2 en 4 rounds × 8 reps : saut de charge massif sur tous les mouvements polyarticulaires (Squat 80kg, Bench 70kg, Strict Press 50kg, RDL 80kg, Lunges & Row 50kg).",
+        days: {
+          lundi: {
+            name: "Lundi",
+            short: "LUN",
+            dispo: "Dispo",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s2_lun_1", reps: "8", name: "back squat", tempo: "20x1", defaultLoad: "75-80 kg", defaultNote: "80kl difficile", restLabel: "1'30", restSec: 90 },
+                  { id: "s2_lun_2", reps: "8", name: "bench press", tempo: "20x1", defaultLoad: "65-70 kg", defaultNote: "70 kilo bien", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s2_lun_3", reps: "10", name: "db arnold press", tempo: "20x1", defaultLoad: "12 kg", defaultNote: "12kl bien", restLabel: "1'", restSec: 60 },
+                  { id: "s2_lun_4", reps: "10", name: "db hammer curl", tempo: "20x1", defaultLoad: "12 kg", defaultNote: "12kl bien", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s2_lun_5", reps: "15-20", name: "anchored sit ups avec db de 10 kg", defaultLoad: "DB 10 kg", defaultNote: "", video: YT_SITUPS, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mardi: {
+            name: "Mardi",
+            short: "MAR",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s2_mar_1", reps: "8", name: "seated strict press", tempo: "20x1", defaultLoad: "45-50 kg", defaultNote: "50kl bien", restLabel: "1'30", restSec: 90 },
+                  { id: "s2_mar_2", reps: "8", name: "romanian deadlift", tempo: "20x1", defaultLoad: "70-80 kg", defaultNote: "80kilo bien", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s2_mar_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s2_mar_3", reps: "20 step", name: "db walking lunges", defaultLoad: "17,5-20 kg", defaultNote: "20kilo difficile", restLabel: "1'", restSec: 60 },
+                  { id: "s2_mar_4", reps: "10", name: "db overhead triceps extension", tempo: "20x1", defaultLoad: "22,5 kg", defaultNote: "22,5", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 3,
+                exercises: [
+                  { id: "s2_mar_5", reps: "40\"/40\"", name: "side plank", defaultLoad: "Poids du corps", defaultNote: "", effortLabel: "40\" effort", effortSec: 40, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mercredi: {
+            name: "Mercredi",
+            short: "MER",
+            dispo: "Cardio Zone 2",
+            blocks: [
+              {
+                type: "recovery",
+                title: "Cardio Easy",
+                rounds: 1,
+                exercises: [
+                  { id: "s2_mer_1", reps: "40'-50'", name: "bike erg easy", defaultLoad: "40'-50' easy", defaultNote: "Validé", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          jeudi: {
+            name: "Jeudi",
+            short: "JEU",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s2_jeu_1", reps: "8/8", name: "barbell reverse lunges", tempo: "20x1", defaultLoad: "50 kg", defaultNote: "50 bien", restLabel: "1'30", restSec: 90 },
+                  { id: "s2_jeu_2", reps: "8", name: "barbell bent over row", tempo: "20x1", defaultLoad: "50 kg", defaultNote: "50. Bien", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s2_jeu_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s2_jeu_3", reps: "10", name: "incline bench chest support bar ez curl", tempo: "20x1", defaultLoad: "Barre EZ", defaultNote: "", video: YT_EZCURL, restLabel: "1'", restSec: 60 },
+                  { id: "s2_jeu_4", reps: "10", name: "weighted ghd hip extension", tempo: "20x1", defaultLoad: "Lesté", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s2_jeu_5", reps: "20", name: "band hamstring curl", tempo: "20x1", defaultLoad: "Élastique", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s2_jeu_6", reps: "40\"-1'", name: "elbow plank", defaultLoad: "Poids du corps", defaultNote: "", effortLabel: "45\" effort", effortSec: 45, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          vendredi: {
+            name: "Vendredi",
+            short: "VEN",
+            dispo: "Dispo wod midi",
+            blocks: [
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s2_ven_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "recovery",
+                title: "Après le WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s2_ven_1", reps: "30min", name: "de bike erg allure easy", defaultLoad: "30min allure easy", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          }
+        }
+      },
+
+      // ======================== S3 ========================
+      {
+        id: "S3",
+        num: 3,
+        dates: "07/12 au 13/12",
+        badgeType: "Historique",
+        cycle: "Cycle 1",
+        phase: "Surcharge Volume (5×10)",
+        formatBadge: "5×10",
+        coachSummary: "Pic de volume Cycle 1 en 5 rounds × 10 reps avec maintien des charges lourdes (« 80kl difficile réussi » au Squat !). Signal de surcharge le jeudi avant WOD (« tête qui tourne »).",
+        days: {
+          lundi: {
+            name: "Lundi",
+            short: "LUN",
+            dispo: "Dispo",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 5,
+                exercises: [
+                  { id: "s3_lun_1", reps: "10", name: "back squat", tempo: "20x1", defaultLoad: "75-80 kg", defaultNote: "80kl difficile réussi", restLabel: "1'30", restSec: 90 },
+                  { id: "s3_lun_2", reps: "10", name: "bench press", tempo: "20x1", defaultLoad: "65-70 kg", defaultNote: "70kl bien", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s3_lun_3", reps: "12", name: "db arnold press", tempo: "20x1", defaultLoad: "12 kg", defaultNote: "12kl bien", restLabel: "1'", restSec: 60 },
+                  { id: "s3_lun_4", reps: "12", name: "db hammer curl", tempo: "20x1", defaultLoad: "12 kg", defaultNote: "12kl bien", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s3_lun_5", reps: "20", name: "anchored sit ups avec db de 12,5 kg", defaultLoad: "DB 12,5 kg", defaultNote: "", video: YT_SITUPS, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mardi: {
+            name: "Mardi",
+            short: "MAR",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 5,
+                exercises: [
+                  { id: "s3_mar_1", reps: "10", name: "seated strict press", tempo: "20x1", defaultLoad: "45 kg", defaultNote: "45kl bien", restLabel: "1'30", restSec: 90 },
+                  { id: "s3_mar_2", reps: "10", name: "romanian deadlift", tempo: "20x1", defaultLoad: "80 kg", defaultNote: "80kl bien", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s3_mar_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s3_mar_3", reps: "24 step", name: "db walking lunges", defaultLoad: "17,5-20 kg", defaultNote: "17,5-20", restLabel: "1'", restSec: 60 },
+                  { id: "s3_mar_4", reps: "12", name: "db overhead triceps extension", tempo: "20x1", defaultLoad: "22,5 kg", defaultNote: "22,5", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 3,
+                exercises: [
+                  { id: "s3_mar_5", reps: "20\"/20\"", name: "side plank db 10kg", defaultLoad: "DB 10 kg", defaultNote: "", effortLabel: "20\" effort", effortSec: 20, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mercredi: {
+            name: "Mercredi",
+            short: "MER",
+            dispo: "Pic Zone 2 (60')",
+            blocks: [
+              {
+                type: "recovery",
+                title: "Cardio Easy",
+                rounds: 1,
+                exercises: [
+                  { id: "s3_mer_1", reps: "60'", name: "bike erg easy", defaultLoad: "60' easy", defaultNote: "Validé", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          jeudi: {
+            name: "Jeudi",
+            short: "JEU",
+            dispo: "Dispo Wod midi",
+            alertBanner: "⚠️ Alerte Coach S3 Jeudi : « Fin de séance avant wod tête qui tourne » (5×10/10 fentes @ 50 kg + 5×10 row @ 50 kg avec 1'30 rest). Repos porté à 1'45-2'00 sur la suite !",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 5,
+                exercises: [
+                  { id: "s3_jeu_1", reps: "10/10", name: "barbell reverse lunges", tempo: "20x1", defaultLoad: "50 kg", defaultNote: "50 dure", restLabel: "1'30", restSec: 90 },
+                  { id: "s3_jeu_2", reps: "10", name: "barbell bent over row", tempo: "20x1", defaultLoad: "50 kg", defaultNote: "50 dure — Fin de séance avant wod tête qui tourne", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s3_jeu_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s3_jeu_3", reps: "12", name: "incline bench chest support bar ez curl", tempo: "20x1", defaultLoad: "Barre EZ", defaultNote: "", video: YT_EZCURL, restLabel: "1'", restSec: 60 },
+                  { id: "s3_jeu_4", reps: "12", name: "weighted ghd hip extension", tempo: "20x1", defaultLoad: "Lesté", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s3_jeu_5", reps: "20", name: "band hamstring curl", tempo: "20x1", defaultLoad: "Élastique", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s3_jeu_6", reps: "30\"", name: "elbow plank plate de 15 kg", defaultLoad: "Plate 15 kg", defaultNote: "", effortLabel: "30\" effort", effortSec: 30, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          vendredi: {
+            name: "Vendredi",
+            short: "VEN",
+            dispo: "Dispo wod midi",
+            blocks: [
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s3_ven_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "recovery",
+                title: "Après le WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s3_ven_1", reps: "30min", name: "de bike erg allure easy", defaultLoad: "30min allure easy", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          }
+        }
+      },
+
+      // ======================== S4 (AVEC SWITCH MODE A / MODE B) ========================
+      {
+        id: "S4",
+        num: 4,
+        dates: "14/12 au 20/12",
+        badgeType: "Deload/Switch",
+        isCurrent: true,
+        hasS4Switch: true,
+        cycle: "Cycle 1",
+        phase: "Mode A : Deload Actif Assimilation (3×8)",
+        formatBadge: "3×8",
+        coachSummary: "Mode A Recommandé après le vertige de S3 Jeudi : Deload Actif (3×8, accessoires en 2 rounds légers, 1'45 de repos sur les fentes du jeudi + 35' bike erg & bain froid mercredi).",
+        days: {
+          lundi: {
+            name: "Lundi",
+            short: "LUN",
+            dispo: "Dispo",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s4_lun_1", reps: "8", name: "back squat", tempo: "20x1", defaultLoad: "70 kg", defaultNote: "", restLabel: "1'30", restSec: 90 },
+                  { id: "s4_lun_2", reps: "8", name: "bench press", tempo: "20x1", defaultLoad: "60 kg", defaultNote: "", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 2,
+                exercises: [
+                  { id: "s4_lun_3", reps: "10", name: "db arnold press", tempo: "20x1", defaultLoad: "12 kg", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s4_lun_4", reps: "10", name: "db hammer curl", tempo: "20x1", defaultLoad: "12 kg", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 3,
+                exercises: [
+                  { id: "s4_lun_5", reps: "15", name: "anchored sit ups avec db de 10 kg", defaultLoad: "DB 10 kg", defaultNote: "", video: YT_SITUPS, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mardi: {
+            name: "Mardi",
+            short: "MAR",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s4_mar_1", reps: "8", name: "seated strict press", tempo: "20x1", defaultLoad: "40 kg", defaultNote: "", restLabel: "1'30", restSec: 90 },
+                  { id: "s4_mar_2", reps: "8", name: "romanian deadlift", tempo: "20x1", defaultLoad: "70 kg", defaultNote: "", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s4_mar_wod", reps: "WOD", name: "WOD du midi (fluide)", defaultLoad: "RPE 7.5", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 2,
+                exercises: [
+                  { id: "s4_mar_3", reps: "16 step", name: "db walking lunges", defaultLoad: "15-17,5 kg", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s4_mar_4", reps: "10", name: "db overhead triceps extension", tempo: "20x1", defaultLoad: "20 kg", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 2,
+                exercises: [
+                  { id: "s4_mar_5", reps: "30\"/30\"", name: "side plank", defaultLoad: "Poids du corps", defaultNote: "", effortLabel: "30\" effort", effortSec: 30, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mercredi: {
+            name: "Mercredi",
+            short: "MER",
+            dispo: "Régénération & Bain froid",
+            blocks: [
+              {
+                type: "recovery",
+                title: "Cardio Easy & Bain Froid",
+                rounds: 1,
+                exercises: [
+                  { id: "s4_mer_1", reps: "35'", name: "bike erg easy", defaultLoad: "35' easy", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s4_mer_2", reps: "10'-15'", name: "bain froid", defaultLoad: "10'-15'", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          jeudi: {
+            name: "Jeudi",
+            short: "JEU",
+            dispo: "Dispo Wod midi",
+            noteBanner: "🛡️ Récupération nerveuse : 3 rounds fluides avec 1'45 de repos sur les fentes avant le WOD.",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s4_jeu_1", reps: "8/8", name: "barbell reverse lunges", tempo: "20x1", defaultLoad: "40 kg", defaultNote: "", restLabel: "1'45", restSec: 105 },
+                  { id: "s4_jeu_2", reps: "8", name: "barbell bent over row", tempo: "20x1", defaultLoad: "42,5 kg", defaultNote: "", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s4_jeu_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "RPE 7.5", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 2,
+                exercises: [
+                  { id: "s4_jeu_3", reps: "10", name: "incline bench chest support bar ez curl", tempo: "20x1", defaultLoad: "Barre EZ léger", defaultNote: "", video: YT_EZCURL, restLabel: "1'", restSec: 60 },
+                  { id: "s4_jeu_4", reps: "10", name: "weighted ghd hip extension", tempo: "20x1", defaultLoad: "Lest modéré", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s4_jeu_5", reps: "15", name: "band hamstring curl", tempo: "20x1", defaultLoad: "Élastique", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 3,
+                exercises: [
+                  { id: "s4_jeu_6", reps: "45\"", name: "elbow plank", defaultLoad: "Poids du corps", defaultNote: "", effortLabel: "45\" effort", effortSec: 45, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          vendredi: {
+            name: "Vendredi",
+            short: "VEN",
+            dispo: "Dispo wod midi",
+            blocks: [
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s4_ven_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "recovery",
+                title: "Après le WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s4_ven_1", reps: "30min", name: "de bike erg allure easy", defaultLoad: "30min allure easy", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          }
+        }
+      },
+
+      // ======================== S5 ========================
+      {
+        id: "S5",
+        num: 5,
+        dates: "21/12 au 27/12",
+        badgeType: "Cycle 2",
+        cycle: "Cycle 2",
+        phase: "Base Recalibrée (4×10)",
+        formatBadge: "4×10+",
+        coachSummary: "Lancement du Cycle 2 en 4×10 recalibré au-dessus de S1 (Squat 75-77,5kg, Bench 67,5kg, RDL 75-80kg), Arnold & Hammer passés à 14 kg, et repos anti-vertige 1'45 le jeudi.",
+        days: {
+          lundi: {
+            name: "Lundi",
+            short: "LUN",
+            dispo: "Dispo",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s5_lun_1", reps: "10", name: "back squat", tempo: "20x1", defaultLoad: "75-77,5 kg", defaultNote: "", restLabel: "1'30", restSec: 90 },
+                  { id: "s5_lun_2", reps: "10", name: "bench press", tempo: "20x1", defaultLoad: "67,5 kg", defaultNote: "", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s5_lun_3", reps: "12", name: "db arnold press", tempo: "20x1", defaultLoad: "14 kg", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s5_lun_4", reps: "12", name: "db hammer curl", tempo: "20x1", defaultLoad: "14 kg", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s5_lun_5", reps: "15-20", name: "anchored sit ups avec db de 12,5 kg", defaultLoad: "DB 12,5 kg", defaultNote: "", video: YT_SITUPS, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mardi: {
+            name: "Mardi",
+            short: "MAR",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s5_mar_1", reps: "10", name: "seated strict press", tempo: "20x1", defaultLoad: "45 kg", defaultNote: "", restLabel: "1'30", restSec: 90 },
+                  { id: "s5_mar_2", reps: "10", name: "romanian deadlift", tempo: "20x1", defaultLoad: "75-80 kg", defaultNote: "", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s5_mar_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s5_mar_3", reps: "24 step", name: "db walking lunges", defaultLoad: "17,5 kg", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s5_mar_4", reps: "12", name: "db overhead triceps extension", tempo: "20x1", defaultLoad: "22,5 kg", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 3,
+                exercises: [
+                  { id: "s5_mar_5", reps: "25\"/25\"", name: "side plank db 10kg", defaultLoad: "DB 10 kg", defaultNote: "", effortLabel: "25\" effort", effortSec: 25, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mercredi: {
+            name: "Mercredi",
+            short: "MER",
+            dispo: "Zone 2 & Bain froid",
+            blocks: [
+              {
+                type: "recovery",
+                title: "Cardio Easy & Bain Froid",
+                rounds: 1,
+                exercises: [
+                  { id: "s5_mer_1", reps: "40'", name: "bike erg easy", defaultLoad: "40' easy", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s5_mer_2", reps: "10'-15'", name: "bain froid", defaultLoad: "10'-15'", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          jeudi: {
+            name: "Jeudi",
+            short: "JEU",
+            dispo: "Dispo Wod midi",
+            noteBanner: "🛡️ Prévention Anti-Vertige : 1'45 de repos obligatoire après les Reverse Lunges 10/10 avant d'attaquer le WOD.",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s5_jeu_1", reps: "10/10", name: "barbell reverse lunges", tempo: "20x1", defaultLoad: "45 kg", defaultNote: "", restLabel: "1'45", restSec: 105 },
+                  { id: "s5_jeu_2", reps: "10", name: "barbell bent over row", tempo: "20x1", defaultLoad: "47,5 kg", defaultNote: "", restLabel: "1'45", restSec: 105 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s5_jeu_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s5_jeu_3", reps: "12", name: "incline bench chest support bar ez curl", tempo: "20x1", defaultLoad: "Barre EZ +2,5kg", defaultNote: "", video: YT_EZCURL, restLabel: "1'", restSec: 60 },
+                  { id: "s5_jeu_4", reps: "12", name: "weighted ghd hip extension", tempo: "20x1", defaultLoad: "Lesté +", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s5_jeu_5", reps: "20", name: "band hamstring curl", tempo: "20x1", defaultLoad: "Élastique", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s5_jeu_6", reps: "35\"", name: "elbow plank plate de 15 kg", defaultLoad: "Plate 15 kg", defaultNote: "", effortLabel: "35\" effort", effortSec: 35, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          vendredi: {
+            name: "Vendredi",
+            short: "VEN",
+            dispo: "Dispo wod midi",
+            blocks: [
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s5_ven_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "recovery",
+                title: "Après le WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s5_ven_1", reps: "30min", name: "de bike erg allure easy", defaultLoad: "30min allure easy", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          }
+        }
+      },
+
+      // ======================== S6 ========================
+      {
+        id: "S6",
+        num: 6,
+        dates: "28/12 au 03/01",
+        badgeType: "Cycle 2",
+        cycle: "Cycle 2",
+        phase: "Intensification Cycle 2 (4×8)",
+        formatBadge: "4×8+",
+        coachSummary: "Montée en puissance en 4×8 : Back Squat 82,5 kg, Bench 72,5-75 kg, Strict Press 50-52,5 kg, RDL 85 kg, Reverse Lunges & Row 52,5 kg, Triceps 25 kg et Sit Ups DB 15 kg.",
+        days: {
+          lundi: {
+            name: "Lundi",
+            short: "LUN",
+            dispo: "Dispo",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s6_lun_1", reps: "8", name: "back squat", tempo: "20x1", defaultLoad: "82,5 kg", defaultNote: "", restLabel: "1'30", restSec: 90 },
+                  { id: "s6_lun_2", reps: "8", name: "bench press", tempo: "20x1", defaultLoad: "72,5-75 kg", defaultNote: "", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s6_lun_3", reps: "10", name: "db arnold press", tempo: "20x1", defaultLoad: "14 kg", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s6_lun_4", reps: "10", name: "db hammer curl", tempo: "20x1", defaultLoad: "14 kg", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s6_lun_5", reps: "15-20", name: "anchored sit ups avec db de 15 kg", defaultLoad: "DB 15 kg", defaultNote: "", video: YT_SITUPS, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mardi: {
+            name: "Mardi",
+            short: "MAR",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s6_mar_1", reps: "8", name: "seated strict press", tempo: "20x1", defaultLoad: "50-52,5 kg", defaultNote: "", restLabel: "1'30", restSec: 90 },
+                  { id: "s6_mar_2", reps: "8", name: "romanian deadlift", tempo: "20x1", defaultLoad: "85 kg", defaultNote: "", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s6_mar_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s6_mar_3", reps: "20 step", name: "db walking lunges", defaultLoad: "20 kg", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s6_mar_4", reps: "10", name: "db overhead triceps extension", tempo: "20x1", defaultLoad: "25 kg", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 3,
+                exercises: [
+                  { id: "s6_mar_5", reps: "25\"/25\"", name: "side plank db 10kg", defaultLoad: "DB 10 kg", defaultNote: "", effortLabel: "25\" effort", effortSec: 25, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mercredi: {
+            name: "Mercredi",
+            short: "MER",
+            dispo: "Cardio Zone 2",
+            blocks: [
+              {
+                type: "recovery",
+                title: "Cardio Easy",
+                rounds: 1,
+                exercises: [
+                  { id: "s6_mer_1", reps: "50'", name: "bike erg easy", defaultLoad: "50' easy", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          jeudi: {
+            name: "Jeudi",
+            short: "JEU",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 4,
+                exercises: [
+                  { id: "s6_jeu_1", reps: "8/8", name: "barbell reverse lunges", tempo: "20x1", defaultLoad: "52,5 kg", defaultNote: "", restLabel: "1'45", restSec: 105 },
+                  { id: "s6_jeu_2", reps: "8", name: "barbell bent over row", tempo: "20x1", defaultLoad: "52,5 kg", defaultNote: "", restLabel: "1'45", restSec: 105 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s6_jeu_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s6_jeu_3", reps: "10", name: "incline bench chest support bar ez curl", tempo: "20x1", defaultLoad: "Barre EZ lourd", defaultNote: "", video: YT_EZCURL, restLabel: "1'", restSec: 60 },
+                  { id: "s6_jeu_4", reps: "10", name: "weighted ghd hip extension", tempo: "20x1", defaultLoad: "Lest lourd", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s6_jeu_5", reps: "20", name: "band hamstring curl", tempo: "20x1", defaultLoad: "Élastique", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s6_jeu_6", reps: "35\"", name: "elbow plank plate de 15 kg", defaultLoad: "Plate 15 kg", defaultNote: "", effortLabel: "35\" effort", effortSec: 35, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          vendredi: {
+            name: "Vendredi",
+            short: "VEN",
+            dispo: "Dispo wod midi",
+            blocks: [
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s6_ven_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "recovery",
+                title: "Après le WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s6_ven_1", reps: "30min", name: "de bike erg allure easy", defaultLoad: "30min allure easy", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          }
+        }
+      },
+
+      // ======================== S7 ========================
+      {
+        id: "S7",
+        num: 7,
+        dates: "04/01 au 10/01",
+        badgeType: "Cycle 2",
+        cycle: "Cycle 2",
+        phase: "Surcharge Peak Volume (5×10)",
+        formatBadge: "5×10+",
+        coachSummary: "Semaine Peak Volume du Cycle 2 (5×10) : objectif 5×10 validé à 82,5 kg au Back Squat, 72,5 kg au Bench, 85 kg au RDL, et repos sécurité 2'00 + hydratation/glucides le jeudi avant WOD.",
+        days: {
+          lundi: {
+            name: "Lundi",
+            short: "LUN",
+            dispo: "Dispo",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 5,
+                exercises: [
+                  { id: "s7_lun_1", reps: "10", name: "back squat", tempo: "20x1", defaultLoad: "82,5 kg", defaultNote: "Objectif 5×10 validé", restLabel: "1'45", restSec: 105 },
+                  { id: "s7_lun_2", reps: "10", name: "bench press", tempo: "20x1", defaultLoad: "72,5 kg", defaultNote: "", restLabel: "1'30", restSec: 90 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s7_lun_3", reps: "12", name: "db arnold press", tempo: "20x1", defaultLoad: "14 kg", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s7_lun_4", reps: "12", name: "db hammer curl", tempo: "20x1", defaultLoad: "14 kg", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s7_lun_5", reps: "20", name: "anchored sit ups avec db de 15 kg", defaultLoad: "DB 15 kg", defaultNote: "", video: YT_SITUPS, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mardi: {
+            name: "Mardi",
+            short: "MAR",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 5,
+                exercises: [
+                  { id: "s7_mar_1", reps: "10", name: "seated strict press", tempo: "20x1", defaultLoad: "47,5 kg", defaultNote: "", restLabel: "1'30", restSec: 90 },
+                  { id: "s7_mar_2", reps: "10", name: "romanian deadlift", tempo: "20x1", defaultLoad: "85 kg", defaultNote: "", restLabel: "1'45", restSec: 105 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s7_mar_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s7_mar_3", reps: "24 step", name: "db walking lunges", defaultLoad: "20 kg", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s7_mar_4", reps: "12", name: "db overhead triceps extension", tempo: "20x1", defaultLoad: "25 kg", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 3,
+                exercises: [
+                  { id: "s7_mar_5", reps: "25\"/25\"", name: "side plank db 12,5kg", defaultLoad: "DB 12,5 kg", defaultNote: "", effortLabel: "25\" effort", effortSec: 25, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mercredi: {
+            name: "Mercredi",
+            short: "MER",
+            dispo: "Pic Zone 2 (60')",
+            blocks: [
+              {
+                type: "recovery",
+                title: "Cardio Easy",
+                rounds: 1,
+                exercises: [
+                  { id: "s7_mer_1", reps: "60'", name: "bike erg easy", defaultLoad: "60' easy", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          jeudi: {
+            name: "Jeudi",
+            short: "JEU",
+            dispo: "Dispo Wod midi",
+            noteBanner: "🔥 Protocole Sécurité S7 Jeudi : 2'00 de repos complet sur les 5 rounds de fentes @ 50 kg + hydratation/glucides rapides avant d'entrer dans le WOD !",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 5,
+                exercises: [
+                  { id: "s7_jeu_1", reps: "10/10", name: "barbell reverse lunges", tempo: "20x1", defaultLoad: "50 kg", defaultNote: "2'00 rest + hydratation/glucides", restLabel: "2'00", restSec: 120 },
+                  { id: "s7_jeu_2", reps: "10", name: "barbell bent over row", tempo: "20x1", defaultLoad: "52,5 kg", defaultNote: "", restLabel: "1'45", restSec: 105 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s7_jeu_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s7_jeu_3", reps: "12", name: "incline bench chest support bar ez curl", tempo: "20x1", defaultLoad: "Barre EZ lourd", defaultNote: "", video: YT_EZCURL, restLabel: "1'", restSec: 60 },
+                  { id: "s7_jeu_4", reps: "12", name: "weighted ghd hip extension", tempo: "20x1", defaultLoad: "Lest lourd", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s7_jeu_5", reps: "20", name: "band hamstring curl", tempo: "20x1", defaultLoad: "Élastique", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 4,
+                exercises: [
+                  { id: "s7_jeu_6", reps: "35\"", name: "elbow plank plate de 20 kg", defaultLoad: "Plate 20 kg", defaultNote: "", effortLabel: "35\" effort", effortSec: 35, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          vendredi: {
+            name: "Vendredi",
+            short: "VEN",
+            dispo: "Dispo wod midi",
+            blocks: [
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s7_ven_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "recovery",
+                title: "Après le WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s7_ven_1", reps: "30min", name: "de bike erg allure easy", defaultLoad: "30min allure easy", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          }
+        }
+      },
+
+      // ======================== S8 ========================
+      {
+        id: "S8",
+        num: 8,
+        dates: "11/01 au 17/01",
+        badgeType: "Cycle 2",
+        cycle: "Cycle 2",
+        phase: "Deload & Bilan / Test Rep Max Propre (3×6-8)",
+        formatBadge: "3×6-8",
+        coachSummary: "Semaine 8 de Deload & Bilan : 3 rounds × 6-8 reps techniques + série Top Set RPE 8.5 optionnelle pour valider les nouveaux records sans fatigue résiduelle + 15' bain froid le mercredi.",
+        days: {
+          lundi: {
+            name: "Lundi",
+            short: "LUN",
+            dispo: "Dispo",
+            noteBanner: "🏆 Option Top Set RPE 8.5 propre : 2×6 montants + 1×6-8 @ 87,5-90 kg (Squat) et 77,5-80 kg (Bench), ou 3×8 léger.",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s8_lun_1", reps: "6-8", name: "back squat (Technique + Top Set RPE 8.5 opt.)", tempo: "20x1", defaultLoad: "75 → 87,5 kg", defaultNote: "", restLabel: "2'00", restSec: 120 },
+                  { id: "s8_lun_2", reps: "6-8", name: "bench press (Technique + Top Set RPE 8.5 opt.)", tempo: "20x1", defaultLoad: "65 → 77,5 kg", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 2,
+                exercises: [
+                  { id: "s8_lun_3", reps: "10", name: "db arnold press", tempo: "20x1", defaultLoad: "14 kg", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s8_lun_4", reps: "10", name: "db hammer curl", tempo: "20x1", defaultLoad: "14 kg", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 3,
+                exercises: [
+                  { id: "s8_lun_5", reps: "15", name: "anchored sit ups avec db de 12,5 kg", defaultLoad: "DB 12,5 kg", defaultNote: "", video: YT_SITUPS, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mardi: {
+            name: "Mardi",
+            short: "MAR",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s8_mar_1", reps: "6-8", name: "seated strict press (Top Set RPE 8.5 opt.)", tempo: "20x1", defaultLoad: "45 → 52,5 kg", defaultNote: "", restLabel: "2'00", restSec: 120 },
+                  { id: "s8_mar_2", reps: "6-8", name: "romanian deadlift (Top Set RPE 8.5 opt.)", tempo: "20x1", defaultLoad: "75 → 90 kg", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s8_mar_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "Fluide", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 2,
+                exercises: [
+                  { id: "s8_mar_3", reps: "16 step", name: "db walking lunges", defaultLoad: "17,5 kg", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s8_mar_4", reps: "10", name: "db overhead triceps extension", tempo: "20x1", defaultLoad: "22,5 kg", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 2,
+                exercises: [
+                  { id: "s8_mar_5", reps: "30\"/30\"", name: "side plank db 10kg", defaultLoad: "DB 10 kg", defaultNote: "", effortLabel: "30\" effort", effortSec: 30, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          mercredi: {
+            name: "Mercredi",
+            short: "MER",
+            dispo: "Zone 2 & 15' Bain froid",
+            blocks: [
+              {
+                type: "recovery",
+                title: "Cardio Easy & Bain Froid",
+                rounds: 1,
+                exercises: [
+                  { id: "s8_mer_1", reps: "40'", name: "bike erg easy", defaultLoad: "40' easy", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s8_mer_2", reps: "15'", name: "bain froid", defaultLoad: "15'", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          jeudi: {
+            name: "Jeudi",
+            short: "JEU",
+            dispo: "Dispo Wod midi",
+            blocks: [
+              {
+                type: "pre",
+                title: "Avant le WOD",
+                rounds: 3,
+                exercises: [
+                  { id: "s8_jeu_1", reps: "6/6-8/8", name: "barbell reverse lunges (Top Set RPE 8.5 opt.)", tempo: "20x1", defaultLoad: "45 → 55 kg", defaultNote: "", restLabel: "2'00", restSec: 120 },
+                  { id: "s8_jeu_2", reps: "6-8", name: "barbell bent over row (Top Set RPE 8.5 opt.)", tempo: "20x1", defaultLoad: "47,5 → 57,5 kg", defaultNote: "", restLabel: "1'45", restSec: 105 }
+                ]
+              },
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s8_jeu_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "Fluide", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "post",
+                title: "Après le WOD",
+                rounds: 2,
+                exercises: [
+                  { id: "s8_jeu_3", reps: "10", name: "incline bench chest support bar ez curl", tempo: "20x1", defaultLoad: "Barre EZ", defaultNote: "", video: YT_EZCURL, restLabel: "1'", restSec: 60 },
+                  { id: "s8_jeu_4", reps: "10", name: "weighted ghd hip extension", tempo: "20x1", defaultLoad: "Lest modéré", defaultNote: "", restLabel: "1'", restSec: 60 },
+                  { id: "s8_jeu_5", reps: "15", name: "band hamstring curl", tempo: "20x1", defaultLoad: "Élastique", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              },
+              {
+                type: "core",
+                title: "Core / Finisher",
+                rounds: 3,
+                exercises: [
+                  { id: "s8_jeu_6", reps: "45\"", name: "elbow plank", defaultLoad: "Poids du corps", defaultNote: "", effortLabel: "45\" effort", effortSec: 45, restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          },
+          vendredi: {
+            name: "Vendredi",
+            short: "VEN",
+            dispo: "Dispo wod midi",
+            blocks: [
+              {
+                type: "wod",
+                title: "WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s8_ven_wod", reps: "WOD", name: "WOD du midi", defaultLoad: "WOD", defaultNote: "", restLabel: "2'00", restSec: 120 }
+                ]
+              },
+              {
+                type: "recovery",
+                title: "Après le WOD",
+                rounds: 1,
+                exercises: [
+                  { id: "s8_ven_1", reps: "30min", name: "de bike erg allure easy", defaultLoad: "30min allure easy", defaultNote: "", restLabel: "1'", restSec: 60 }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ];
+
+    // S4 Mode B: Pic Force Lourde (4 rounds x 6 reps, 2'00 rest)
+    const S4_HEAVY_MODE_B = {
+      phase: "Mode B : Pic Force Lourde (4×6 • 2'00 rest)",
+      formatBadge: "4×6",
+      coachSummary: "Mode B activé (Pic Force Lourde 4 rounds × 6 reps, 2'00 rest) : Back Squat 85 kg, Bench 75 kg, Strict Press 52,5 kg, RDL 85-90 kg, Reverse Lunges 6/6 @ 52,5 kg (2'00 rest) et Row 55 kg.",
+      preRounds: 4,
+      exercises: {
+        "s4_lun_1": { reps: "6", defaultLoad: "85 kg", restLabel: "2'00", restSec: 120 },
+        "s4_lun_2": { reps: "6", defaultLoad: "75 kg", restLabel: "2'00", restSec: 120 },
+        "s4_mar_1": { reps: "6", defaultLoad: "52,5 kg", restLabel: "2'00", restSec: 120 },
+        "s4_mar_2": { reps: "6", defaultLoad: "85-90 kg", restLabel: "2'00", restSec: 120 },
+        "s4_jeu_1": { reps: "6/6", defaultLoad: "52,5 kg", restLabel: "2'00", restSec: 120 },
+        "s4_jeu_2": { reps: "6", defaultLoad: "55 kg", restLabel: "2'00", restSec: 120 }
+      }
+    };
+
+    // SVG Analytics Data S1 -> S8
+    const LIFT_PROGRESSIONS = [
+      { id: "squat", name: "Back Squat", color: "#D4FF00", values: [70, 80, 80, 70, 76.5, 82.5, 82.5, 87.5], heavyS4: 85, gain: "+17,5 kg (5×10 @ 82,5kg)" },
+      { id: "rdl", name: "Romanian Deadlift", color: "#00E5FF", values: [50, 80, 80, 70, 77.5, 85, 85, 90], heavyS4: 87.5, gain: "+40 kg vs S1" },
+      { id: "bench", name: "Bench Press", color: "#FF5500", values: [60, 70, 70, 60, 67.5, 74, 72.5, 77.5], heavyS4: 75, gain: "+17,5 kg" },
+      { id: "row", name: "Bent Over Row", color: "#38BDF8", values: [40, 50, 50, 42.5, 47.5, 52.5, 52.5, 57.5], heavyS4: 55, gain: "+17,5 kg" },
+      { id: "lunges", name: "Reverse Lunges", color: "#B558FF", values: [40, 50, 50, 40, 45, 52.5, 50, 55], heavyS4: 52.5, gain: "+15 kg & 2'00 rest" },
+      { id: "press", name: "Seated Strict Press", color: "#FACC15", values: [40, 50, 45, 40, 45, 51.5, 47.5, 52.5], heavyS4: 52.5, gain: "+12,5 kg" }
+    ];
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT & LOCALSTORAGE
+    // =========================================================================
+    const STORAGE_KEY = "fb_hyper_wod_reptincel_v3";
+
+    let appState = {
+      viewMode: "focus",
+      selectedWeek: "S4",
+      selectedDay: "lundi",
+      s4Mode: "deload",          // 'deload' (Mode A) | 'heavy' (Mode B)
+      selectedChartLift: "all",
+      lastTimerSec: 90,
+      lastTimerLabel: "Repos 1'30",
+      completedRounds: {},
+      customLoads: {},
+      customNotes: {},
+      audio: {
+        profile: "coach",        // DEFAULT AT STARTUP: Coach Reptincel (100% separate from Buzzer!)
+        boostPct: 250,           // 250% default
+        nickname: "Reptincel",
+        catchphrase: "Bouge ton cul, ça va reprendre !",
+        preAlertPhrase: "Reptincel ! Dix secondes, sous la barre !",
+        voiceName: "Fenrir",     // Default Coach Vénère
+        insistence: "triple",
+        preAlert10s: true,
+        countdown321: true,
+        flashModal: true,
+        vibrate: true
+      }
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          appState = {
+            ...appState,
+            ...parsed,
+            audio: { ...appState.audio, ...(parsed.audio || {}) }
+          };
+        } else {
+          seedHistoricalWeeks();
+        }
+      } catch (e) {
+        seedHistoricalWeeks();
+      }
+    }
+
+    function seedHistoricalWeeks() {
+      ["S1", "S2", "S3"].forEach(wId => {
+        const week = getEffectiveWeek(wId);
+        Object.values(week.days).forEach(day => {
+          day.blocks.forEach(block => {
+            block.exercises.forEach(ex => {
+              for (let r = 1; r <= block.rounds; r++) {
+                appState.completedRounds[`${ex.id}_r${r}`] = true;
+              }
+            });
+          });
+        });
+      });
+      saveState();
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          selectedWeek: appState.selectedWeek,
+          selectedDay: appState.selectedDay,
+          s4Mode: appState.s4Mode,
+          lastTimerSec: appState.lastTimerSec,
+          lastTimerLabel: appState.lastTimerLabel,
+          completedRounds: appState.completedRounds,
+          customLoads: appState.customLoads,
+          customNotes: appState.customNotes,
+          audio: appState.audio
+        }));
+      } catch (e) {}
+    }
+
+    function getEffectiveWeek(weekId) {
+      const base = PROGRAM_WEEKS.find(w => w.id === weekId) || PROGRAM_WEEKS[0];
+      if (weekId !== "S4" || appState.s4Mode !== "heavy") return base;
+
+      const clone = JSON.parse(JSON.stringify(base));
+      clone.phase = S4_HEAVY_MODE_B.phase;
+      clone.formatBadge = S4_HEAVY_MODE_B.formatBadge;
+      clone.coachSummary = S4_HEAVY_MODE_B.coachSummary;
+      Object.values(clone.days).forEach(day => {
+        day.blocks.forEach(block => {
+          if (block.type === "pre") {
+            block.rounds = S4_HEAVY_MODE_B.preRounds;
+            block.exercises.forEach(ex => {
+              if (S4_HEAVY_MODE_B.exercises[ex.id]) {
+                Object.assign(ex, S4_HEAVY_MODE_B.exercises[ex.id]);
+              }
+            });
+          }
+        });
+      });
+      return clone;
+    }
+
+    function getExerciseLoad(ex) {
+      const key = appState.selectedWeek === "S4" ? `${ex.id}_${appState.s4Mode}` : ex.id;
+      if (Object.prototype.hasOwnProperty.call(appState.customLoads, key)) {
+        return appState.customLoads[key];
+      }
+      return ex.defaultLoad || "";
+    }
+
+    function updateExerciseLoad(exId, val) {
+      const key = appState.selectedWeek === "S4" ? `${exId}_${appState.s4Mode}` : exId;
+      appState.customLoads[key] = val;
+      saveState();
+    }
+
+    function getExerciseNote(ex) {
+      if (Object.prototype.hasOwnProperty.call(appState.customNotes, ex.id)) {
+        return appState.customNotes[ex.id];
+      }
+      return ex.defaultNote || "";
+    }
+
+    function updateExerciseNote(exId, val) {
+      appState.customNotes[exId] = val;
+      saveState();
+    }
+
+    function calculateWeekCompletion(weekId) {
+      const week = getEffectiveWeek(weekId);
+      let total = 0, done = 0;
+      Object.values(week.days).forEach(day => {
+        day.blocks.forEach(block => {
+          block.exercises.forEach(ex => {
+            for (let r = 1; r <= block.rounds; r++) {
+              total++;
+              if (appState.completedRounds[`${ex.id}_r${r}`]) done++;
+            }
+          });
+        });
+      });
+      return total === 0 ? 0 : Math.round((done / total) * 100);
+    }
+
+    function calculateDayCompletion(week, dayKey) {
+      const day = week.days[dayKey];
+      if (!day) return { done: 0, total: 0, pct: 0 };
+      let total = 0, done = 0;
+      day.blocks.forEach(b => b.exercises.forEach(ex => {
+        for (let r = 1; r <= b.rounds; r++) {
+          total++;
+          if (appState.completedRounds[`${ex.id}_r${r}`]) done++;
+        }
+      }));
+      return { done, total, pct: total === 0 ? 0 : Math.round((done / total) * 100) };
+    }
+
+    // =========================================================================
+    // 4. PRECISION DRIFT-PROOF TIMER ENGINE
+    // =========================================================================
+    let timerInterval = null;
+    let timerEndTimestamp = 0;
+    let timerRemaining = 0;
+    let timerTotal = 0;
+    let timerPaused = true;
+    let timerContextText = "";
+    let lastTriggeredSecond = -1;
+
+    function formatSeconds(sec) {
+      const s = Math.max(0, Math.ceil(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+    }
+
+    function startTimer(seconds, labelText) {
+      unlockAudioChannels();
+      stopOngoingAlarmLoop();
+      if (timerInterval) clearInterval(timerInterval);
+
+      appState.lastTimerSec = seconds;
+      appState.lastTimerLabel = labelText || `Repos ${formatSeconds(seconds)}`;
+      saveState();
+
+      timerTotal = seconds;
+      timerRemaining = seconds;
+      timerEndTimestamp = Date.now() + seconds * 1000;
+      timerPaused = false;
+      timerContextText = appState.lastTimerLabel;
+      lastTriggeredSecond = seconds + 1;
+
+      document.getElementById("timer-label").textContent = timerContextText;
+      requestWakeLock();
+      updateTimerUI();
+
+      // Subtle start confirmation click
+      if (audioCtx && fxGain) {
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.frequency.setValueAtTime(1100, audioCtx.currentTime);
+        g.gain.setValueAtTime(0.18, audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.045);
+        osc.connect(g);
+        g.connect(fxGain);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.05);
+      }
+
+      timerInterval = setInterval(() => {
+        if (timerPaused) return;
+
+        const msLeft = timerEndTimestamp - Date.now();
+        const secLeft = Math.max(0, Math.ceil(msLeft / 1000));
+        timerRemaining = secLeft;
+        updateTimerUI();
+
+        if (secLeft !== lastTriggeredSecond) {
+          lastTriggeredSecond = secLeft;
+
+          if (secLeft === 10 && timerTotal >= 15) {
+            triggerPreAlert10s();
+          } else if (secLeft === 3 || secLeft === 2 || secLeft === 1) {
+            triggerCountdownTick();
+          } else if (secLeft <= 0) {
+            clearInterval(timerInterval);
+            timerInterval = null;
+            timerPaused = true;
+            releaseWakeLock();
+
+            const badge = document.getElementById("timer-status-badge");
+            badge.textContent = "GO !";
+            badge.className = "text-[10px] font-mono font-extrabold uppercase px-1.5 py-0.5 rounded bg-flame text-white animate-pulse";
+            document.getElementById("timer-label").textContent = `🔥 ${appState.audio.nickname.toUpperCase()} : ${appState.audio.catchphrase}`;
+
+            triggerFullFinishAlarm(timerContextText);
+          }
+        }
+      }, 140);
+    }
+
+    function restartLastTimer() {
+      startTimer(appState.lastTimerSec || 90, appState.lastTimerLabel || "Repos 1'30");
+    }
+
+    function togglePauseTimer() {
+      unlockAudioChannels();
+      stopOngoingAlarmLoop();
+      if (timerRemaining <= 0) {
+        restartLastTimer();
+        return;
+      }
+      timerPaused = !timerPaused;
+      if (!timerPaused) {
+        timerEndTimestamp = Date.now() + timerRemaining * 1000;
+        requestWakeLock();
+      } else {
+        releaseWakeLock();
+      }
+      updateTimerUI();
+    }
+
+    function stopTimer() {
+      stopOngoingAlarmLoop();
+      if (timerInterval) clearInterval(timerInterval);
+      timerInterval = null;
+      timerRemaining = 0;
+      timerTotal = 0;
+      timerPaused = true;
+      releaseWakeLock();
+      document.getElementById("timer-label").textContent = "Cochez R1..R5 pour lancer la récup automatiquement";
+      updateTimerUI();
+    }
+
+    function adjustTimer(deltaSec) {
+      unlockAudioChannels();
+      if (timerRemaining > 0) {
+        timerRemaining = Math.max(3, timerRemaining + deltaSec);
+        timerTotal = Math.max(timerTotal, timerRemaining);
+        timerEndTimestamp = Date.now() + timerRemaining * 1000;
+        lastTriggeredSecond = timerRemaining + 1;
+        updateTimerUI();
+      } else {
+        const preset = deltaSec > 0 ? 90 : 60;
+        startTimer(preset, `Repos ${formatSeconds(preset)}`);
+      }
+    }
+
+    function updateTimerUI() {
+      const display = document.getElementById("timer-display");
+      const bar = document.getElementById("timer-bar");
+      const badge = document.getElementById("timer-status-badge");
+      const pauseBtn = document.getElementById("timer-pause-btn");
+
+      display.textContent = formatSeconds(timerRemaining);
+
+      if (timerRemaining > 0 && timerRemaining <= 10) {
+        display.className = "font-mono text-2xl sm:text-3xl font-extrabold tracking-tight text-flame leading-none";
+        bar.className = "h-full bg-flame transition-all duration-200";
+      } else {
+        display.className = "font-mono text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-none";
+        bar.className = "h-full bg-volt transition-all duration-200";
+      }
+
+      const pct = timerTotal > 0 ? ((timerTotal - timerRemaining) / timerTotal) * 100 : 0;
+      bar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+
+      if (timerRemaining <= 0) {
+        badge.textContent = "PRÊT";
+        badge.className = "text-[10px] font-mono font-bold uppercase px-1.5 py-0.5 rounded bg-white/5 text-neutral-400";
+        pauseBtn.innerHTML = `<i data-lucide="play" class="w-4 h-4 fill-carbon-950"></i>`;
+      } else if (timerPaused) {
+        badge.textContent = "PAUSE";
+        badge.className = "text-[10px] font-mono font-bold uppercase px-1.5 py-0.5 rounded bg-flame/20 text-flame";
+        pauseBtn.innerHTML = `<i data-lucide="play" class="w-4 h-4 fill-carbon-950"></i>`;
+      } else {
+        badge.textContent = timerRemaining <= 10 ? "SOUS LA BARRE !" : "RÉCUP EN COURS";
+        badge.className = timerRemaining <= 10
+          ? "text-[10px] font-mono font-extrabold uppercase px-1.5 py-0.5 rounded bg-flame text-white animate-pulse"
+          : "text-[10px] font-mono font-bold uppercase px-1.5 py-0.5 rounded bg-volt/20 text-volt";
+        pauseBtn.innerHTML = `<i data-lucide="pause" class="w-4 h-4 fill-carbon-950"></i>`;
+      }
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 5. STUDIO AUDIO & VOICE SETTINGS CONTROLS
+    // =========================================================================
+    function previewBoostBadge(val) {
+      const pct = Number(val);
+      const drawerBadge = document.getElementById("drawer-boost-badge");
+      if (drawerBadge) drawerBadge.textContent = pct >= 250 ? `${pct}% TURBO` : `${pct}%`;
+    }
+
+    function onBoostSliderChange(val) {
+      appState.audio.boostPct = Number(val);
+      unlockAudioChannels();
+      syncFxGainNode();
+      saveState();
+      syncAudioIndicators();
+      if (ttsReadyState === "ready") updateTtsBadgeUI("ready");
+    }
+
+    function readVoiceInputsIntoState() {
+      const nickEl = document.getElementById("input-tts-nickname");
+      const catchEl = document.getElementById("input-tts-catchphrase");
+      const preEl = document.getElementById("input-tts-prealert");
+      const voiceEl = document.getElementById("select-tts-voice");
+
+      if (nickEl) appState.audio.nickname = nickEl.value.trim() || "Reptincel";
+      if (catchEl) appState.audio.catchphrase = catchEl.value.trim() || "Bouge ton cul, ça va reprendre !";
+      if (preEl) appState.audio.preAlertPhrase = preEl.value.trim() || `${appState.audio.nickname} ! Dix secondes, sous la barre !`;
+      if (voiceEl) appState.audio.voiceName = voiceEl.value || "Fenrir";
+      saveState();
+      syncAudioIndicators();
+    }
+
+    async function applyCustomVoiceConfig(playImmediately) {
+      stopOngoingAlarmLoop();
+      readVoiceInputsIntoState();
+      appState.audio.profile = "coach";
+      saveState();
+      renderAudioDrawerControls();
+
+      const btn = document.getElementById("btn-generate-test-voice");
+      const origHTML = btn ? btn.innerHTML : "";
+      if (btn) btn.innerHTML = `<span>⏳ GÉNÉRATION VOIX GEMINI IA...</span>`;
+
+      await preloadCoachReptincelVoices();
+
+      if (btn) btn.innerHTML = origHTML;
+      if (playImmediately) {
+        const mainSpoken = `${appState.audio.nickname} ! ${appState.audio.catchphrase}`;
+        await playCoachReptincelPhrase(mainSpoken, true);
+      }
+    }
+
+    function quickSelectAndTestProfile(profId) {
+      stopOngoingAlarmLoop();
+      appState.audio.profile = profId;
+      saveState();
+      syncAudioIndicators();
+      playActiveProfileSalvoOnce();
+    }
+
+    function selectInsistenceMode(modeId) {
+      appState.audio.insistence = modeId;
+      saveState();
+      renderAudioDrawerControls();
+    }
+
+    function toggleAudioFlag(flagKey) {
+      appState.audio[flagKey] = !appState.audio[flagKey];
+      saveState();
+      renderAudioDrawerControls();
+    }
+
+    function openAudioDrawer() {
+      unlockAudioChannels();
+      document.getElementById("input-tts-nickname").value = appState.audio.nickname || "Reptincel";
+      document.getElementById("input-tts-catchphrase").value = appState.audio.catchphrase || "Bouge ton cul, ça va reprendre !";
+      document.getElementById("input-tts-prealert").value = appState.audio.preAlertPhrase || "Reptincel ! Dix secondes, sous la barre !";
+      document.getElementById("select-tts-voice").value = appState.audio.voiceName || "Fenrir";
+
+      renderAudioDrawerControls();
+      const modal = document.getElementById("audio-drawer-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeAudioDrawer() {
+      stopOngoingAlarmLoop();
+      readVoiceInputsIntoState();
+      const modal = document.getElementById("audio-drawer-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function syncAudioIndicators() {
+      const pct = appState.audio.boostPct;
+      const prof = SOUND_PROFILES[appState.audio.profile] || SOUND_PROFILES.coach;
+      const nickUpper = (appState.audio.nickname || "REPTINCEL").toUpperCase();
+
+      const headerSum = document.getElementById("header-sound-summary");
+      if (headerSum) {
+        headerSum.textContent = appState.audio.profile === "coach"
+          ? `🔥 COACH ${nickUpper} • ${pct}%`
+          : `🔊 ${prof.short} • ${pct}%`;
+      }
+
+      const stripVal = document.getElementById("strip-boost-val");
+      if (stripVal) stripVal.textContent = `${pct}%`;
+
+      const dockBtn = document.getElementById("dock-sound-btn");
+      if (dockBtn) {
+        dockBtn.innerHTML = appState.audio.profile === "coach"
+          ? `<span>🔥 ${nickUpper} ${pct}%</span>`
+          : `<span>🔊 ${prof.short} ${pct}%</span>`;
+      }
+
+      previewBoostBadge(pct);
+      const slider = document.getElementById("boost-slider");
+      if (slider && Number(slider.value) !== pct) slider.value = pct;
+
+      // Highlight active profile pill in top strip
+      Object.keys(SOUND_PROFILES).forEach(k => {
+        const pill = document.getElementById(`pill-prof-${k}`);
+        if (!pill) return;
+        const isAct = appState.audio.profile === k;
+        if (isAct && k === "coach") {
+          pill.className = "px-3 py-1.5 rounded-xl text-[11px] font-sport font-extrabold transition border bg-gradient-to-r from-flame to-orange-500 text-white border-flame shadow-[0_0_15px_rgba(255,85,0,0.4)]";
+        } else if (isAct) {
+          pill.className = "px-3 py-1.5 rounded-xl text-[11px] font-sport font-extrabold transition border bg-volt text-carbon-950 border-volt shadow-[0_0_14px_rgba(212,255,0,0.32)]";
+        } else {
+          pill.className = "px-3 py-1.5 rounded-xl text-[11px] font-sport font-semibold transition border bg-carbon-900/90 text-neutral-300 border-white/10 hover:border-white/30 hover:text-white";
+        }
+      });
+    }
+
+    function renderAudioDrawerControls() {
+      syncAudioIndicators();
+
+      const profGrid = document.getElementById("drawer-profiles-grid");
+      profGrid.innerHTML = Object.values(SOUND_PROFILES).map(p => {
+        const isAct = appState.audio.profile === p.id;
+        const isCoach = p.id === "coach";
+        return `
+          <button onclick="quickSelectAndTestProfile('${p.id}'); renderAudioDrawerControls();" class="p-3.5 rounded-2xl border text-left transition ${
+            isAct
+              ? (isCoach ? 'bg-flame/15 border-flame shadow-[0_0_18px_rgba(255,85,0,0.25)]' : 'bg-volt/15 border-volt shadow-[0_0_16px_rgba(212,255,0,0.2)]')
+              : 'bg-carbon-900/90 border-white/10 hover:border-white/25'
+          }">
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-sport font-bold text-xs sm:text-sm ${isAct ? (isCoach ? 'text-flame' : 'text-volt') : 'text-white'}">${p.title}</span>
+              ${isAct ? `<span class="px-1.5 py-0.5 rounded ${isCoach ? 'bg-flame text-white' : 'bg-volt text-carbon-950'} font-mono text-[10px] font-extrabold">ACTIF</span>` : '<span class="text-[10px] font-mono text-neutral-500">▶ Écouter</span>'}
+            </div>
+            <p class="text-[11px] text-neutral-400 leading-snug">${p.desc}</p>
+          </button>
+        `;
+      }).join("");
+
+      const insGrid = document.getElementById("drawer-insistence-grid");
+      insGrid.innerHTML = INSISTENCE_MODES.map(m => {
+        const isAct = appState.audio.insistence === m.id;
+        return `
+          <button onclick="selectInsistenceMode('${m.id}')" class="p-3 rounded-xl border text-left transition ${
+            isAct
+              ? 'bg-flame/20 border-flame text-white'
+              : 'bg-carbon-900/80 border-white/10 text-neutral-300 hover:border-white/25'
+          }">
+            <div class="text-xs font-sport font-bold ${isAct ? 'text-flame' : 'text-white'}">${m.title}</div>
+            <div class="text-[11px] text-neutral-400 mt-0.5">${m.desc}</div>
+          </button>
+        `;
+      }).join("");
+
+      ["preAlert10s", "countdown321", "flashModal", "vibrate"].forEach(fk => {
+        const btn = document.getElementById(`flag-${fk}`);
+        if (!btn) return;
+        const on = !!appState.audio[fk];
+        btn.className = `p-3 rounded-xl border text-left transition flex items-center justify-between ${
+          on ? 'bg-carbon-800 border-volt/45' : 'bg-carbon-950/60 border-white/10 opacity-70'
+        }`;
+        const dot = btn.querySelector(".status-dot");
+        if (dot) {
+          dot.className = `status-dot w-6 h-6 rounded-lg flex items-center justify-center font-mono text-xs font-extrabold ${
+            on ? 'bg-volt text-carbon-950' : 'bg-white/5 text-neutral-500'
+          }`;
+          dot.textContent = on ? "✓" : "";
+        }
+      });
+
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 6. UI HELPERS & NAVIGATION
+    // =========================================================================
+    function getBlockTheme(type) {
+      switch (type) {
+        case "pre":
+          return {
+            accent: "text-volt",
+            bgBadge: "bg-volt/15 text-volt border-volt/35",
+            borderCard: "border-l-4 border-l-volt",
+            roundActive: "bg-volt text-carbon-950 border-volt font-extrabold shadow-[0_0_15px_rgba(212,255,0,0.4)]",
+            roundIdle: "bg-carbon-950/90 text-neutral-300 border-white/15 hover:border-volt/60 hover:text-volt",
+            tag: "AVANT LE WOD • FORCE / HYPER"
+          };
+        case "wod":
+          return {
+            accent: "text-flame",
+            bgBadge: "bg-flame/15 text-flame border-flame/40",
+            borderCard: "border-l-4 border-l-flame",
+            roundActive: "bg-flame text-white border-flame font-extrabold shadow-[0_0_15px_rgba(255,85,0,0.4)]",
+            roundIdle: "bg-carbon-950/90 text-neutral-300 border-white/15 hover:border-flame/60 hover:text-flame",
+            tag: "WOD CROSSFIT MIDI"
+          };
+        case "post":
+        case "recovery":
+          return {
+            accent: "text-recup",
+            bgBadge: "bg-recup/15 text-recup border-recup/35",
+            borderCard: "border-l-4 border-l-recup",
+            roundActive: "bg-recup text-carbon-950 border-recup font-extrabold shadow-[0_0_15px_rgba(0,229,255,0.4)]",
+            roundIdle: "bg-carbon-950/90 text-neutral-300 border-white/15 hover:border-recup/60 hover:text-recup",
+            tag: type === "recovery" ? "BIKE ERG ZONE 2 & BAIN FROID" : "APRÈS LE WOD • ACCESSOIRES"
+          };
+        case "core":
+        default:
+          return {
+            accent: "text-corep",
+            bgBadge: "bg-corep/15 text-corep border-corep/35",
+            borderCard: "border-l-4 border-l-corep",
+            roundActive: "bg-corep text-white border-corep font-extrabold shadow-[0_0_15px_rgba(181,88,255,0.4)]",
+            roundIdle: "bg-carbon-950/90 text-neutral-300 border-white/15 hover:border-corep/60 hover:text-corep",
+            tag: "CORE / FINISHER"
+          };
+      }
+    }
+
+    function setViewMode(mode) {
+      appState.viewMode = mode;
+      renderAll();
+    }
+
+    function selectWeek(weekId) {
+      appState.selectedWeek = weekId;
+      saveState();
+      renderAll();
+    }
+
+    function selectDay(dayKey) {
+      appState.selectedDay = dayKey;
+      saveState();
+      renderViewContent();
+    }
+
+    function toggleS4Mode(mode) {
+      appState.s4Mode = mode;
+      saveState();
+      renderAll();
+    }
+
+    function toggleRound(exId, roundIdx, restSec, exName, restLabel) {
+      unlockAudioChannels();
+      const key = `${exId}_r${roundIdx}`;
+      const isNowDone = !appState.completedRounds[key];
+      if (isNowDone) {
+        appState.completedRounds[key] = true;
+        startTimer(restSec, `${exName} (R${roundIdx} validé • Repos ${restLabel})`);
+      } else {
+        delete appState.completedRounds[key];
+      }
+      saveState();
+      renderTimeline();
+      renderViewContent();
+    }
+
+    function toggleAllDayRounds(weekId, dayKey) {
+      const week = getEffectiveWeek(weekId);
+      const day = week.days[dayKey];
+      if (!day) return;
+      let allChecked = true;
+      day.blocks.forEach(b => b.exercises.forEach(ex => {
+        for (let r = 1; r <= b.rounds; r++) {
+          if (!appState.completedRounds[`${ex.id}_r${r}`]) allChecked = false;
+        }
+      }));
+      day.blocks.forEach(b => b.exercises.forEach(ex => {
+        for (let r = 1; r <= b.rounds; r++) {
+          if (allChecked) delete appState.completedRounds[`${ex.id}_r${r}`];
+          else appState.completedRounds[`${ex.id}_r${r}`] = true;
+        }
+      }));
+      saveState();
+      renderTimeline();
+      renderViewContent();
+    }
+
+    function openTempoModal() {
+      const m = document.getElementById("tempo-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+    function closeTempoModal() {
+      const m = document.getElementById("tempo-modal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+    function openResetModal() {
+      const m = document.getElementById("reset-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+    function closeResetModal() {
+      const m = document.getElementById("reset-modal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+    function confirmResetData() {
+      appState.completedRounds = {};
+      appState.customLoads = {};
+      appState.customNotes = {};
+      appState.s4Mode = "deload";
+      seedHistoricalWeeks();
+      closeResetModal();
+      renderAll();
+    }
+
+    // =========================================================================
+    // 7. RENDERERS: TIMELINE, VUE SÉANCE, GRILLE HEBDO, PROGRESSION & COACH
+    // =========================================================================
+    function renderNavTabs() {
+      ["focus", "grid", "analytics"].forEach(t => {
+        const el = document.getElementById(`tab-${t}`);
+        if (appState.viewMode === t) {
+          el.className = "flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-sport font-extrabold uppercase tracking-wide bg-volt text-carbon-950 shadow-sm transition-all";
+        } else {
+          el.className = "flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-sport font-bold uppercase tracking-wide text-neutral-400 hover:text-white transition-all";
+        }
+      });
+
+      const tl = document.getElementById("week-timeline-section");
+      const bn = document.getElementById("week-banner");
+      if (appState.viewMode === "analytics") {
+        tl.classList.add("hidden");
+        bn.classList.add("hidden");
+      } else {
+        tl.classList.remove("hidden");
+        bn.classList.remove("hidden");
+      }
+    }
+
+    function renderTimeline() {
+      const cur = getEffectiveWeek(appState.selectedWeek);
+      document.getElementById("cycle-indicator").textContent = `${cur.cycle} — ${cur.phase}`;
+      document.getElementById("week-label-short").textContent = cur.id;
+
+      const pct = calculateWeekCompletion(cur.id);
+      document.getElementById("week-progress-bar").style.width = `${pct}%`;
+      document.getElementById("week-progress-pct").textContent = `${pct}%`;
+
+      const container = document.getElementById("weeks-container");
+      container.innerHTML = PROGRAM_WEEKS.map(rawW => {
+        const w = getEffectiveWeek(rawW.id);
+        const isSel = w.id === appState.selectedWeek;
+        const wPct = calculateWeekCompletion(w.id);
+
+        let badgeHTML = "";
+        if (w.badgeType === "Historique") {
+          badgeHTML = `<span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-volt/15 text-volt border border-volt/30">Historique</span>`;
+        } else if (w.badgeType === "Deload/Switch") {
+          badgeHTML = `<span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-extrabold bg-flame/20 text-flame border border-flame/45">Deload/Switch</span>`;
+        } else {
+          badgeHTML = `<span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-recup/15 text-recup border border-recup/30">Cycle 2</span>`;
+        }
+
+        return `
+          <button onclick="selectWeek('${w.id}')" class="text-left shrink-0 w-44 p-3 rounded-2xl transition-all border ${
+            isSel
+              ? 'bg-carbon-800 border-volt active-week-glow'
+              : 'carbon-card hover:bg-carbon-800/80 hover:border-white/20'
+          }">
+            <div class="flex items-center justify-between gap-1 mb-1">
+              <div class="flex items-center gap-1.5">
+                <span class="font-display text-xl tracking-wide ${isSel ? 'text-volt' : 'text-white'} leading-none">${w.id}</span>
+                <span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-white/[0.06] text-neutral-300">${w.formatBadge}</span>
+              </div>
+              ${badgeHTML}
+            </div>
+            <div class="text-[11px] font-mono text-neutral-400 mb-1">${w.dates}</div>
+            <div class="text-xs font-sport font-bold text-neutral-200 truncate mb-2">${w.phase}</div>
+            <div class="w-full h-1 rounded-full bg-carbon-950 overflow-hidden">
+              <div class="h-full ${wPct === 100 ? 'bg-volt' : 'bg-flame'} transition-all" style="width: ${wPct}%"></div>
+            </div>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderWeekBanner() {
+      const week = getEffectiveWeek(appState.selectedWeek);
+      const banner = document.getElementById("week-banner");
+
+      const s4SwitchHTML = week.hasS4Switch ? `
+        <div class="mt-4 pt-3.5 border-t border-white/10 flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <i data-lucide="git-branch" class="w-4 h-4 text-flame shrink-0"></i>
+            <span class="text-xs font-sport font-bold uppercase tracking-wide text-neutral-200">Switch S4 (selon ta récup après S3) :</span>
+          </div>
+          <div class="inline-flex flex-wrap p-1 rounded-xl bg-carbon-950 border border-white/10 gap-1">
+            <button onclick="toggleS4Mode('deload')" class="px-3 py-1.5 rounded-lg text-xs font-sport font-bold transition ${
+              appState.s4Mode === 'deload'
+                ? 'bg-volt text-carbon-950 font-extrabold'
+                : 'text-neutral-400 hover:text-white'
+            }">
+              Mode A : Deload Actif Assimilation (3×8 — Recommandé)
+            </button>
+            <button onclick="toggleS4Mode('heavy')" class="px-3 py-1.5 rounded-lg text-xs font-sport font-bold transition ${
+              appState.s4Mode === 'heavy'
+                ? 'bg-flame text-white font-extrabold'
+                : 'text-neutral-400 hover:text-white'
+            }">
+              Mode B : Pic Force Lourde (4×6 • 2'00 rest)
+            </button>
+          </div>
+        </div>
+      ` : "";
+
+      banner.innerHTML = `
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-lg bg-volt/15 border border-volt/35 font-mono text-xs font-bold text-volt">${week.id} • ${week.dates}</span>
+              <span class="px-2 py-0.5 rounded-md bg-white/[0.06] font-mono text-[10px] font-bold text-neutral-300">${week.badgeType.toUpperCase()}</span>
+              <h2 class="font-sport text-base sm:text-lg font-bold text-white">${week.cycle} — ${week.phase}</h2>
+            </div>
+            <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed">${week.coachSummary}</p>
+          </div>
+          <button onclick="openTempoModal()" class="self-start md:self-center flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/10 text-xs font-mono font-bold text-volt transition shrink-0">
+            <i data-lucide="info" class="w-3.5 h-3.5"></i>
+            <span>TEMPO 20X1</span>
+          </button>
+        </div>
+        ${s4SwitchHTML}
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // 1. VUE SÉANCE (MOBILE GYM MODE)
+    // -------------------------------------------------------------------------
+    function renderFocusView(week) {
+      const dayKeys = ["lundi", "mardi", "mercredi", "jeudi", "vendredi"];
+      const activeDay = week.days[appState.selectedDay] || week.days.lundi;
+      const dayStats = calculateDayCompletion(week, appState.selectedDay);
+
+      const daySelectorHTML = `
+        <div class="space-y-3 mb-4">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1 w-full sm:w-auto">
+              ${dayKeys.map(k => {
+                const d = week.days[k];
+                const isAct = k === appState.selectedDay;
+                const st = calculateDayCompletion(week, k);
+                const complete = st.total > 0 && st.done === st.total;
+                return `
+                  <button onclick="selectDay('${k}')" class="shrink-0 flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl font-sport text-xs sm:text-sm font-bold uppercase tracking-wide transition-all border ${
+                    isAct
+                      ? 'bg-volt text-carbon-950 border-volt shadow-[0_0_18px_rgba(212,255,0,0.3)]'
+                      : 'carbon-card text-neutral-300 hover:text-white hover:border-white/20'
+                  }">
+                    <span>${d.short}</span>
+                    <span class="hidden md:inline font-normal opacity-80">• ${d.name}</span>
+                    ${complete
+                      ? `<span class="w-4 h-4 rounded-full ${isAct ? 'bg-carbon-950 text-volt' : 'bg-volt/20 text-volt'} flex items-center justify-center text-[10px] font-mono">✓</span>`
+                      : `<span class="text-[10px] font-mono ${isAct ? 'text-carbon-800' : 'text-neutral-500'}">${st.done}/${st.total}</span>`
+                    }
+                  </button>
+                `;
+              }).join("")}
+            </div>
+
+            <div class="flex items-center gap-2 ml-auto">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/10 text-xs text-neutral-300">
+                <i data-lucide="clock" class="w-3.5 h-3.5 text-recup"></i>
+                <span>Dispo : <strong class="text-white">${activeDay.dispo}</strong></span>
+              </span>
+              <button onclick="toggleAllDayRounds('${week.id}', '${appState.selectedDay}')" class="px-3 py-1.5 rounded-xl bg-volt/10 hover:bg-volt/20 border border-volt/30 text-xs font-sport font-bold text-volt transition">
+                Tout cocher
+              </button>
+            </div>
+          </div>
+
+          <!-- Session Completion Bar (%) -->
+          <div class="carbon-card rounded-xl px-3.5 py-2 flex items-center justify-between gap-3">
+            <span class="text-xs font-sport font-bold text-neutral-300 uppercase">
+              Progression Séance ${activeDay.name} : <span class="text-white font-mono">${dayStats.done}/${dayStats.total} séries</span>
+            </span>
+            <div class="flex items-center gap-2.5 flex-1 max-w-xs">
+              <div class="flex-1 h-2 rounded-full bg-carbon-950 overflow-hidden border border-white/10">
+                <div class="h-full bg-gradient-to-r from-flame to-volt transition-all duration-300" style="width: ${dayStats.pct}%"></div>
+              </div>
+              <span class="font-mono text-xs font-extrabold text-volt w-9 text-right">${dayStats.pct}%</span>
+            </div>
+          </div>
+        </div>
+      `;
+
+      let bannersHTML = "";
+      if (activeDay.alertBanner) {
+        bannersHTML += `
+          <div class="mb-4 p-3.5 rounded-2xl bg-flame/15 border border-flame/45 flex items-start gap-3">
+            <i data-lucide="alert-triangle" class="w-5 h-5 text-flame shrink-0 mt-0.5"></i>
+            <div class="text-xs sm:text-sm text-white font-medium leading-relaxed">${activeDay.alertBanner}</div>
+          </div>
+        `;
+      }
+      if (activeDay.noteBanner) {
+        bannersHTML += `
+          <div class="mb-4 p-3.5 rounded-2xl bg-recup/10 border border-recup/35 flex items-start gap-3">
+            <i data-lucide="shield-check" class="w-5 h-5 text-recup shrink-0 mt-0.5"></i>
+            <div class="text-xs sm:text-sm text-neutral-100 leading-relaxed">${activeDay.noteBanner}</div>
+          </div>
+        `;
+      }
+
+      const blocksHTML = activeDay.blocks.map(block => {
+        const theme = getBlockTheme(block.type);
+
+        const exCardsHTML = block.exercises.map(ex => {
+          const loadVal = getExerciseLoad(ex).replace(/"/g, '&quot;');
+          const noteVal = getExerciseNote(ex).replace(/"/g, '&quot;');
+          const safeName = ex.name.replace(/'/g, "\\'");
+
+          let roundsHTML = "";
+          for (let r = 1; r <= block.rounds; r++) {
+            const isChecked = !!appState.completedRounds[`${ex.id}_r${r}`];
+            roundsHTML += `
+              <button
+                onclick="toggleRound('${ex.id}', ${r}, ${ex.restSec}, '${safeName}', '${ex.restLabel}')"
+                class="round-btn w-11 h-11 rounded-xl border font-mono text-xs flex flex-col items-center justify-center ${
+                  isChecked ? theme.roundActive : theme.roundIdle
+                }"
+                title="Valider R${r} et lancer automatiquement ${ex.restLabel} de récup"
+              >
+                <span>R${r}</span>
+                ${isChecked ? '<span class="text-[9px] leading-none">✓</span>' : ''}
+              </button>
+            `;
+          }
+
+          return `
+            <div class="p-4 rounded-2xl bg-carbon-900/90 border border-white/[0.08] hover:border-white/[0.16] transition space-y-3.5">
+              <!-- Top Row: Reps + Title + YouTube / Tempo + Timer Button -->
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-start sm:items-center gap-3">
+                  <span class="px-3 py-1.5 rounded-xl bg-carbon-950 border border-white/15 font-mono text-sm sm:text-base font-extrabold ${theme.accent} shrink-0">
+                    ${ex.reps}
+                  </span>
+                  <div>
+                    <h4 class="font-sport text-base sm:text-lg font-bold text-white leading-snug capitalize">${ex.name}</h4>
+                    <div class="flex flex-wrap items-center gap-2 mt-1">
+                      ${ex.tempo ? `
+                        <button onclick="openTempoModal()" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-volt/15 hover:bg-volt/25 border border-volt/35 font-mono text-[11px] font-bold text-volt uppercase transition">
+                          <span>TEMPO ${ex.tempo}</span>
+                          <i data-lucide="help-circle" class="w-3 h-3"></i>
+                        </button>
+                      ` : ''}
+                      ${ex.video ? `
+                        <a href="${ex.video}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-flame/20 hover:bg-flame text-flame hover:text-white border border-flame/45 text-[11px] font-sport font-bold transition">
+                          <i data-lucide="youtube" class="w-3.5 h-3.5"></i>
+                          <span>VIDÉO YOUTUBE</span>
+                        </a>
+                      ` : ''}
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Direct Effort / Rest Timer Buttons -->
+                <div class="flex items-center gap-2 self-start sm:self-center shrink-0">
+                  ${ex.effortSec ? `
+                    <button
+                      onclick="startTimer(${ex.effortSec}, 'GAINAGE • ${safeName} (${ex.effortLabel})')"
+                      class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-corep/20 hover:bg-corep text-corep hover:text-white border border-corep/40 font-mono text-xs font-bold transition"
+                    >
+                      <i data-lucide="flame" class="w-3.5 h-3.5"></i>
+                      <span>${ex.effortLabel}</span>
+                    </button>
+                  ` : ''}
+                  <button
+                    onclick="startTimer(${ex.restSec}, '${safeName} • Repos ${ex.restLabel}')"
+                    class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-volt/15 hover:bg-volt text-volt hover:text-carbon-950 border border-volt/35 font-mono text-xs font-extrabold transition"
+                  >
+                    <i data-lucide="timer" class="w-3.5 h-3.5"></i>
+                    <span>${ex.restLabel} rest</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Bottom Row: Clickable R1..R5 Bubbles + Editable Load & Note -->
+              <div class="pt-3 border-t border-white/[0.06] flex flex-col xl:flex-row xl:items-center justify-between gap-3">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="text-[11px] font-mono uppercase tracking-wider text-neutral-500 mr-0.5">Séries :</span>
+                  ${roundsHTML}
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 flex-1 xl:max-w-xl">
+                  <div class="sm:col-span-5 relative">
+                    <span class="text-[10px] font-mono uppercase text-neutral-500 absolute left-3 top-1.5">Charge</span>
+                    <input
+                      type="text"
+                      value="${loadVal}"
+                      oninput="updateExerciseLoad('${ex.id}', this.value)"
+                      placeholder="Ex: 80 kg"
+                      class="w-full pt-5 pb-1.5 px-3 rounded-xl bg-carbon-950 border border-white/10 focus:border-volt focus:outline-none font-mono text-xs font-bold text-white transition"
+                    />
+                  </div>
+                  <div class="sm:col-span-7 relative">
+                    <span class="text-[10px] font-mono uppercase text-neutral-500 absolute left-3 top-1.5">Sensations / Note</span>
+                    <input
+                      type="text"
+                      value="${noteVal}"
+                      oninput="updateExerciseNote('${ex.id}', this.value)"
+                      placeholder="Ex: 80kl difficile réussi..."
+                      class="w-full pt-5 pb-1.5 px-3 rounded-xl bg-carbon-950 border border-white/10 focus:border-volt focus:outline-none font-mono text-xs text-volt placeholder:text-neutral-600 transition"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        return `
+          <div class="carbon-card rounded-2xl p-4 sm:p-5 ${theme.borderCard} space-y-3.5">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <div class="flex items-center gap-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-mono font-bold uppercase tracking-wider ${theme.bgBadge}">
+                  ${theme.tag}
+                </span>
+                <h3 class="font-sport text-base sm:text-lg font-bold text-white">${block.title}</h3>
+              </div>
+              <span class="font-mono text-xs font-extrabold px-3 py-1 rounded-lg bg-carbon-950 text-white border border-white/10">
+                ${block.rounds} ${block.rounds > 1 ? 'ROUNDS' : 'BLOC'}
+              </span>
+            </div>
+            <div class="space-y-3">
+              ${exCardsHTML}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      return `
+        ${daySelectorHTML}
+        ${bannersHTML}
+        <div class="space-y-4">
+          ${blocksHTML}
+        </div>
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // 2. GRILLE HEBDO (MODE TABLEUR PRO 5 COLONNES)
+    // -------------------------------------------------------------------------
+    function renderGridView(week) {
+      const dayKeys = ["lundi", "mardi", "mercredi", "jeudi", "vendredi"];
+
+      const colsHTML = dayKeys.map(k => {
+        const day = week.days[k];
+
+        const blocksHTML = day.blocks.map(block => {
+          const theme = getBlockTheme(block.type);
+          return `
+            <div class="p-3 rounded-xl bg-carbon-900/95 border border-white/[0.07] ${theme.borderCard} space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] font-sport font-bold uppercase tracking-wider ${theme.accent}">${block.title}</span>
+                <span class="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-white/5 text-neutral-200">${block.rounds} rounds</span>
+              </div>
+              <div class="space-y-2">
+                ${block.exercises.map(ex => {
+                  const load = getExerciseLoad(ex);
+                  const note = getExerciseNote(ex);
+                  let doneCount = 0;
+                  for (let r = 1; r <= block.rounds; r++) {
+                    if (appState.completedRounds[`${ex.id}_r${r}`]) doneCount++;
+                  }
+                  const isDone = doneCount === block.rounds;
+
+                  return `
+                    <div class="pt-1.5 border-t border-white/[0.06] first:border-0 first:pt-0 text-xs">
+                      <div class="flex items-start justify-between gap-1">
+                        <span class="font-medium text-neutral-100 leading-snug">
+                          <strong class="font-mono ${theme.accent}">${ex.reps}</strong> ${ex.name}
+                        </span>
+                        ${isDone ? '<span class="text-volt font-mono text-[10px] shrink-0">✓</span>' : ''}
+                      </div>
+                      <div class="flex flex-wrap items-center gap-1.5 mt-1 font-mono text-[11px] text-neutral-400">
+                        ${ex.tempo ? `<span class="px-1 rounded bg-white/5 text-neutral-300">${ex.tempo}</span>` : ''}
+                        <span class="text-white font-bold">${load}</span>
+                        <span>• ${ex.restLabel} rest</span>
+                        ${ex.video ? `<a href="${ex.video}" target="_blank" rel="noopener noreferrer" class="text-flame underline font-bold">YouTube</a>` : ''}
+                      </div>
+                      ${note ? `<div class="mt-1 px-2 py-0.5 rounded bg-volt/10 border border-volt/25 font-mono text-[11px] text-volt">“${note}”</div>` : ''}
+                    </div>
+                  `;
+                }).join("")}
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        return `
+          <div class="carbon-card rounded-2xl p-3.5 flex flex-col justify-between space-y-3">
+            <div class="space-y-3">
+              <div class="pb-2.5 border-b border-white/10 flex items-center justify-between">
+                <div>
+                  <h3 class="font-display text-xl tracking-wider text-white leading-none">${day.name.toUpperCase()}</h3>
+                  <p class="text-[11px] text-neutral-400 mt-0.5">${day.dispo}</p>
+                </div>
+                <button onclick="appState.selectedDay='${k}'; setViewMode('focus');" class="px-2.5 py-1 rounded-lg bg-volt/15 hover:bg-volt text-volt hover:text-carbon-950 font-sport font-bold text-xs transition">
+                  Ouvrir
+                </button>
+              </div>
+
+              ${day.alertBanner ? `<div class="p-2 rounded-lg bg-flame/15 border border-flame/40 text-[11px] text-flame font-semibold">${day.alertBanner}</div>` : ''}
+              ${day.noteBanner ? `<div class="p-2 rounded-lg bg-recup/10 border border-recup/30 text-[11px] text-recup font-medium">${day.noteBanner}</div>` : ''}
+
+              <div class="space-y-2.5">
+                ${blocksHTML}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      return `
+        <div class="space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-neutral-400">
+            <span>Mode Tableur Pro 5 colonnes — Fidélité totale à votre capture S1-S3 + programmation S4→S8.</span>
+            <div class="flex flex-wrap items-center gap-3 text-[11px]">
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-volt"></span>Avant WOD</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-flame"></span>WOD</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-recup"></span>Après WOD / Zone 2</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-corep"></span>Core</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-3.5">
+            ${colsHTML}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------------------------------------------------------------
+    // 3. PROGRESSION & ANALYSE COACH (COURBES SVG S1 -> S8)
+    // -------------------------------------------------------------------------
+    function setChartFilter(liftId) {
+      appState.selectedChartLift = liftId;
+      renderViewContent();
+    }
+
+    function buildProgressionSVG() {
+      const width = 780, height = 320;
+      const padL = 50, padR = 28, padT = 26, padB = 46;
+      const plotW = width - padL - padR;
+      const plotH = height - padT - padB;
+      const minV = 35, maxV = 96;
+      const weeks = ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"];
+      const formats = ["4×10", "4×8", "5×10", appState.s4Mode === "heavy" ? "4×6" : "3×8", "4×10", "4×8", "5×10", "3×6-8"];
+
+      const xFor = (i) => padL + (i / (weeks.length - 1)) * plotW;
+      const yFor = (v) => padT + plotH - ((v - minV) / (maxV - minV)) * plotH;
+
+      let grid = "";
+      [40, 50, 60, 70, 80, 90].forEach(val => {
+        const y = yFor(val);
+        grid += `
+          <line x1="${padL}" y1="${y}" x2="${width - padR}" y2="${y}" stroke="rgba(255,255,255,0.07)" stroke-dasharray="4 4" />
+          <text x="${padL - 10}" y="${y + 4}" text-anchor="end" fill="#9CA3AF" font-size="11" font-family="JetBrains Mono">${val}kg</text>
+        `;
+      });
+
+      let xAxis = "";
+      weeks.forEach((w, idx) => {
+        const x = xFor(idx);
+        const isS4 = w === "S4";
+        xAxis += `
+          <line x1="${x}" y1="${padT}" x2="${x}" y2="${padT + plotH}" stroke="${isS4 ? 'rgba(255,85,0,0.38)' : 'rgba(255,255,255,0.04)'}" />
+          <text x="${x}" y="${height - 20}" text-anchor="middle" fill="${isS4 ? '#FF5500' : '#FFFFFF'}" font-weight="800" font-size="12" font-family="JetBrains Mono">${w}</text>
+          <text x="${x}" y="${height - 5}" text-anchor="middle" fill="#9CA3AF" font-size="10" font-family="JetBrains Mono">${formats[idx]}</text>
+        `;
+      });
+
+      const lifts = appState.selectedChartLift === "all"
+        ? LIFT_PROGRESSIONS
+        : LIFT_PROGRESSIONS.filter(l => l.id === appState.selectedChartLift);
+
+      let paths = "";
+      lifts.forEach(lift => {
+        const pts = lift.values.map((v, idx) => {
+          const val = (idx === 3 && appState.s4Mode === "heavy") ? lift.heavyS4 : v;
+          return { x: xFor(idx), y: yFor(val), val, w: weeks[idx] };
+        });
+        const d = pts.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(" ");
+        paths += `
+          <path d="${d}" fill="none" stroke="${lift.color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          ${pts.map(p => `
+            <g class="cursor-pointer">
+              <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="5.5" fill="#0B0D10" stroke="${lift.color}" stroke-width="2.6" />
+              <title>${lift.name} (${p.w}) : ${p.val} kg</title>
+              ${lifts.length === 1 ? `<text x="${p.x.toFixed(1)}" y="${(p.y - 11).toFixed(1)}" text-anchor="middle" fill="${lift.color}" font-size="11" font-weight="800" font-family="JetBrains Mono">${p.val}kg</text>` : ''}
+            </g>
+          `).join("")}
+        `;
+      });
+
+      return `<svg viewBox="0 0 ${width} ${height}" class="w-full h-auto overflow-visible">${grid}${xAxis}${paths}</svg>`;
+    }
+
+    function renderAnalyticsView() {
+      const filterPills = `
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button onclick="setChartFilter('all')" class="px-3 py-1.5 rounded-xl text-xs font-sport font-bold uppercase transition border ${
+            appState.selectedChartLift === 'all'
+              ? 'bg-volt text-carbon-950 border-volt'
+              : 'bg-carbon-900 text-neutral-400 border-white/10 hover:text-white'
+          }">Tous les Lifts</button>
+          ${LIFT_PROGRESSIONS.map(l => `
+            <button onclick="setChartFilter('${l.id}')" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-sport font-bold transition border ${
+              appState.selectedChartLift === l.id
+                ? 'bg-carbon-800 text-white border-white/45'
+                : 'bg-carbon-900/80 text-neutral-400 border-white/10 hover:text-white'
+            }">
+              <span class="w-2.5 h-2.5 rounded-full" style="background:${l.color}"></span>
+              <span>${l.name}</span>
+            </button>
+          `).join("")}
+        </div>
+      `;
+
+      const liftCards = LIFT_PROGRESSIONS.map(l => `
+        <div onclick="setChartFilter('${l.id}')" class="cursor-pointer p-3.5 rounded-2xl bg-carbon-900/90 border border-white/[0.08] hover:border-white/25 transition">
+          <div class="flex items-center justify-between mb-1">
+            <span class="font-sport text-xs font-bold text-white">${l.name}</span>
+            <span class="w-2.5 h-2.5 rounded-full" style="background:${l.color}"></span>
+          </div>
+          <div class="flex items-baseline gap-2 font-mono">
+            <span class="text-xs text-neutral-400">${l.values[0]}kg</span>
+            <span class="text-neutral-600">→</span>
+            <span class="text-lg font-extrabold text-white">${l.values[7]}kg</span>
+          </div>
+          <div class="text-[11px] font-mono font-bold mt-1" style="color:${l.color}">${l.gain}</div>
+        </div>
+      `).join("");
+
+      return `
+        <div class="space-y-5">
+          <div class="carbon-card rounded-2xl p-5 sm:p-6 space-y-5">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div>
+                <span class="text-xs font-mono font-bold uppercase tracking-wider text-volt">Évolution Ondulatoire S1 → S8</span>
+                <h2 class="font-display text-3xl tracking-wide text-white mt-0.5">COURBES DE CHARGES REPTINCEL (CYCLE 1 & CYCLE 2)</h2>
+                <p class="text-xs text-neutral-400">Cliquez sur un lift pour isoler sa trajectoire de charge semaine par semaine.</p>
+              </div>
+              ${filterPills}
+            </div>
+
+            <div class="p-3 sm:p-4 rounded-2xl bg-carbon-950/90 border border-white/[0.07]">
+              ${buildProgressionSVG()}
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+              ${liftCards}
+            </div>
+          </div>
+
+          <!-- Coach Analysis Box -->
+          <div class="carbon-card rounded-2xl p-5 sm:p-6 space-y-4">
+            <div>
+              <span class="text-xs font-mono font-bold uppercase tracking-wider text-flame">Analyse & Ajustements du Coach</span>
+              <h3 class="font-display text-2xl sm:text-3xl tracking-wide text-white mt-0.5">LOGIQUE DE LA SUITE S4 → S8 & PRÉVENTION DU VERTIGE</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+              <div class="p-4 rounded-2xl bg-flame/10 border border-flame/35 space-y-1.5">
+                <div class="font-sport text-sm font-bold text-flame uppercase flex items-center gap-2">
+                  <i data-lucide="heart-pulse" class="w-4 h-4"></i>
+                  <span>1. Correction du Jeudi (« Tête qui tourne » avant WOD)</span>
+                </div>
+                <p class="text-xs text-neutral-200 leading-relaxed">
+                  En Jeudi S3, réaliser <strong class="text-white">5 rounds de 10/10 Reverse Lunges @ 50 kg (100 répétitions unilatérales sous barre) + 5×10 Bent Over Row @ 50 kg</strong> avec seulement <strong class="text-white">1'30 de repos</strong> a provoqué une hypotension/hypoglycémie pré-WOD. Dès S4-S6, le repos passe à <strong class="text-volt">1'45</strong>, puis <strong class="text-volt">2'00 complet + apport glucides/hydratation en S7</strong> pour valider le Peak Volume sans vertige.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-carbon-900/95 border border-white/10 space-y-1.5">
+                <div class="font-sport text-sm font-bold text-volt uppercase flex items-center gap-2">
+                  <i data-lucide="trending-up" class="w-4 h-4"></i>
+                  <span>2. Double Vague Ondulatoire (4×10 → 4×8 → 5×10)</span>
+                </div>
+                <p class="text-xs text-neutral-300 leading-relaxed">
+                  La structure de tes semaines S1→S3 fonctionne à merveille : <strong class="text-white">80 kg validé en 5×10 au Back Squat</strong> et <strong class="text-white">80 kg facile/bien au RDL</strong> (+30 kg depuis S1). Après l'assimilation en <strong class="text-white">S4</strong> (avec switch libre entre Deload 3×8 et Force 4×6), le Cycle 2 reproduit exactement ta vague gagnante pour valider <strong class="text-volt">5×10 @ 82,5 kg au Squat</strong> et <strong class="text-volt">85 kg au RDL en S7</strong>.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-carbon-900/95 border border-white/10 space-y-1.5">
+                <div class="font-sport text-sm font-bold text-recup uppercase flex items-center gap-2">
+                  <i data-lucide="snowflake" class="w-4 h-4"></i>
+                  <span>3. Ondulation Aérobie Bike Erg & Bain Froid</span>
+                </div>
+                <p class="text-xs text-neutral-300 leading-relaxed">
+                  Le Bike Erg du mercredi reproduit la progression <strong class="text-white">35' (S4) → 40' (S5) → 50' (S6) → 60' (S7) → 40' (S8)</strong> associée aux <strong class="text-white">30 min easy du vendredi après WOD</strong> et au bain froid régénérant placé sur les semaines de Deload/Base (S4, S5, S8).
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-carbon-900/95 border border-white/10 space-y-1.5">
+                <div class="font-sport text-sm font-bold text-corep uppercase flex items-center gap-2">
+                  <i data-lucide="dumbbell" class="w-4 h-4"></i>
+                  <span>4. Surcharge Accessoires & Core Lesté</span>
+                </div>
+                <p class="text-xs text-neutral-300 leading-relaxed">
+                  Tes notes <em>« 12kl bien »</em> trois semaines de suite sur l'Arnold Press et le Hammer Curl déclenchent le passage à <strong class="text-white">14 kg en Cycle 2</strong>. L'Overhead Triceps monte à <strong class="text-white">25 kg</strong>, les Anchored Sit Ups à <strong class="text-white">DB 15 kg</strong> et l'Elbow Plank jusqu'à la <strong class="text-white">Plate de 20 kg</strong> en S7.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderViewContent() {
+      const container = document.getElementById("view-container");
+      const week = getEffectiveWeek(appState.selectedWeek);
+      if (appState.viewMode === "focus") {
+        container.innerHTML = renderFocusView(week);
+      } else if (appState.viewMode === "grid") {
+        container.innerHTML = renderGridView(week);
+      } else {
+        container.innerHTML = renderAnalyticsView();
+      }
+      lucide.createIcons();
+    }
+
+    function renderAll() {
+      renderNavTabs();
+      syncAudioIndicators();
+      renderTimeline();
+      renderWeekBanner();
+      renderViewContent();
+      lucide.createIcons();
+    }
+
+    // Close modals on backdrop click
+    ["audio-drawer-modal", "tempo-modal", "reset-modal"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.addEventListener("click", (e) => {
+          if (e.target.id === id) {
+            if (id === "audio-drawer-modal") closeAudioDrawer();
+            if (id === "tempo-modal") closeTempoModal();
+            if (id === "reset-modal") closeResetModal();
+          }
+        });
+      }
+    });
+
+    // Global first-interaction audio unlocker for mobile Safari/Chrome
+    window.addEventListener("pointerdown", () => {
+      unlockAudioChannels();
+    }, { once: true });
+
+    // Boot Application & Pre-cache Coach Reptincel Gemini TTS Voice immediately
+    window.addEventListener("DOMContentLoaded", () => {
+      loadState();
+      renderAll();
+      updateTimerUI();
+      updateWakeLockBadge();
+      preloadCoachReptincelVoices();
+    });
+  </script>
+</body>
+</html>
